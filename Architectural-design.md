@@ -2,45 +2,45 @@
 
 ## Table of Contents
 
-1. [Scope](#1-scope)  
-   1.1 [MVP Features](#11-mvp-features)  
-   1.2 [Out-of-scope for MVP](#12-out-of-scope-for-mvp)
+1. [Scope](#scope)  
+  1.1 [MVP Features](#mvp-features)  
+  1.2 [Out-of-scope for MVP](#out-of-scope-for-mvp)
 
-2. [System Dimensions and Non-Functional Requirements](#2-system-dimensions-and-non-functional-requirements)  
-   2.1 [Expected Usage](#21-expected-usage)  
-   2.2 [Performance & Availability](#22-performance--availability)  
-   2.3 [Security Requirements](#23-security-requirements)  
-   2.4 [Usability & Accessibility](#24-usability--accessibility)  
-   2.5 [Maintainability & Scalability](#25-maintainability--scalability)
+2. [System Dimensions and Non-Functional Requirements](#system-dimensions-and-non-functional-requirements)  
+  2.1 [Expected Usage](#expected-usage)  
+  2.2 [Performance & Availability](#performance--availability)  
+  2.3 [Security Requirements](#security-requirements)  
+  2.4 [Usability & Accessibility](#usability--accessibility)  
+  2.5 [Maintainability & Scalability](#maintainability--scalability)
 
-3. [Domain Modeling](#3-domain-modeling)  
-   3.1 [Main Entities](#31-main-entities)  
-   3.2 [Relationships](#32-relationships)  
-   3.3 [Class Diagram](#33-class-diagram)  
-   3.4 [Entity-Relationship Diagram](#34-entity-relationship-diagram)
+3. [Domain Modeling](#domain-modeling)  
+  3.1 [Main Entities](#main-entities)  
+  3.2 [Relationships](#relationships)  
+  3.3 [Class Diagram](#class-diagram)  
+  3.4 [Entity-Relationship Diagram](#entity-relationship-diagram)
 
-4. [Component Description](#4-component-description)  
-   4.1 [Frontend (Presentation Layer)](#41-frontend-client-web)  
-   4.2 [Backend (Business Logic Layer)](#42-backend-api-server)  
-   4.3 [Database Layer](#43-database)  
-   4.4 [External Services](#44-external-services)
+4. [Component Description](#component-description)  
+  4.1 [Frontend (Presentation Layer)](#frontend-client-web)  
+  4.2 [Backend (Business Logic Layer)](#backend-api-server)  
+  4.3 [Database Layer](#database)  
+  4.4 [External Services](#external-services)
 
-5. [System Architecture Diagram and Justification](#5-system-architecture-diagram-and-justification)  
-   5.1 [Component Diagram](#51-component-diagram)  
-   5.2 [Architecture Overview](#52-architecture-overview)  
-   5.3 [Justification](#53-justification)
-
-
+5. [System Architecture Diagram and Justification](#system-architecture-diagram-and-justification)  
+  5.1 [Component Diagram](#component-diagram)  
+  5.2 [Architecture Overview](#architecture-overview)  
+  5.3 [Justification](#justification)
 ---
 
-## 1. Scope
+## Scope
 
-1.1 This MVP implements an internal LinkedIn-style platform for the professors in Universidad EAFIT, designed specifically for students and professors. It includes:
+### MVP Features
+
+This MVP implements an internal LinkedIn-style platform for the professors in Universidad EAFIT, designed specifically for students and professors. It includes:
 
 - **User Authentication (Students and Professors)**  
   The system provides a secure login and registration mechanism.  
   - **Professors** register using their "CC" and EAFIT id to validate their affiliation.  
-  - **Students** register using their EPIK ID, selecting their career and current semester. (If the platform has access to the EAFIT DB, just with the EPIK ID), this ID alone would be sufficient to fetch and validate the student’s name, career, and current semester automatically — eliminating the need for manual input.   
+  - **Students** register using their EPIK ID, selecting their career and current semester. (If the platform has access to the EAFIT DB, just with the EPIK ID), this ID alone would be sufficient to fetch and validate the student's name, career, and current semester automatically — eliminating the need for manual input.   
   Authentication ensures role-based access: professors can edit their profile; students can browse and search; admins can view analytics.
 
 - **Creation and Visualization of Professor Profiles**  
@@ -56,12 +56,12 @@
 - **Filters and Semantic Search for Students**  
   Students can:  
   - Filter professors by subject, type (NFI/elective/program), career, semester, or experience.  
-  - Use a natural language search bar (e.g., “professor with experience in software architecture teaching 4th semester electives”).  
+  - Use a natural language search bar (e.g., "professor with experience in software architecture teaching 4th semester electives").  
   The backend uses OpenAI embeddings to match search queries against the AI-generated summaries, delivering highly relevant results even for complex queries.
 
 - **AI-Generated Summaries of Professor Profiles**  
   Instead of writing their own bios, professors can enter structured data (experience, studies, subjects) and the system automatically generates a readable, professional summary using GPT-4o.  
-  This improves consistency across profiles and provides students with an easier way to understand a professor’s background.
+  This improves consistency across profiles and provides students with an easier way to understand a professor's background.
 
 - **Admin Dashboard with Usage Metrics**  
   A dedicated admin-only interface displays key metrics using interactive charts:  
@@ -71,45 +71,48 @@
   - Underrepresented areas (e.g., subjects with no registered professors)  
   This data helps EAFIT administrators make informed academic decisions
 
+### Out-of-scope for MVP
 
-1.2 The MVP focuses on core academic exploration and professor discovery, excluding social features, comments, or real-time chat for now.
+The MVP focuses on core academic exploration and professor discovery, excluding social features, comments, or real-time chat for now.
 
 ---
 
-## 2. System Dimensions and Non-Functional Requirements
+## System Dimensions and Non-Functional Requirements
 
-2.1 **Expected Usage**
+### Expected Usage
 
 - ~900 professors, ~8000–10000 students (No including graduated students who want to look for professors)
 - Peak usage: start of each academic semester
 - Estimated: 50–100 requests/min during peaks
 
-2.2 **Performance & Availability**
+### Performance & Availability
 
 - REST API response time: les than 300ms
 
-2.3 **Security Requirements**
+### Security Requirements
 
 - Institucional use
 - JWT-based authentication
 - Role-based access control (Student, Professor, Admin)
 
-2.4 **Usability & Accessibility**
+### Usability & Accessibility
 
 - Responsive design
 - Simple and clean UI
 - Accessible from desktop and mobile devices (web)
 
-2.5 **Maintainability & Scalability**
+### Maintainability & Scalability
 
 - Modular architecture
 - PostgreSQL allows cloud scaling
 
 ---
 
-## 3. Domain Modeling
+## Domain Modeling
 
 This section describes the main entities that define the business domain and support the proposed solution for the professor discovery platform.
+
+### Main Entities
 
 `Student`
 Represents a university student using the platform to search and connect with professors. Students authenticate using their `epik_id`.
@@ -199,24 +202,28 @@ Represents a system administrator who monitors platform usage and accesses detai
     - Student distribution by program.
     - Student distribution by semester.
 
----
+### Relationships
+
+The entities are connected through the following relationships:
+- Students can view multiple Professor profiles (one-to-many via SearchLog)
+- Professors can teach multiple Subjects (many-to-many via ProfessorSubject)
+- Each SearchLog entry connects one Student to one Professor
+- Admins can access all analytics data across the system
 
 ### Class Diagram
 ![Class Diagram](https://github.com/user-attachments/assets/0a309ff6-6a5c-41ac-869d-af20d4110b7b)
 
-
 ### Entity-Relationship Diagram
 ![Entity-Relationship Diagram](https://github.com/user-attachments/assets/30b0573d-dd50-48b1-81e4-c107def457da)
 
-
-## 4. Component Description
+## Component Description
 
 ## Stack
 ![stack](https://github.com/user-attachments/assets/0b0c7eb3-4c4b-436e-a3ac-3fd0cbe8a89b)
 
 The system is structured into modular components that work together to deliver the platform's functionality. Each component is responsible for a specific role and communicates with others through well-defined interfaces. Below is a description of the main components and the technologies used to implement each one.
 
-### 4.1 Frontend (Client Web)
+### Frontend (Client Web)
 
 - **Technology Stack**: HTML, CSS, JavaScript, Bootstrap 5
 - **Description**: This is the user interface that allows students, professors, and administrators to interact with the system. It provides:
@@ -225,7 +232,7 @@ The system is structured into modular components that work together to deliver t
   - Access to the admin dashboard
 - **Communication**: Connects to the backend through RESTful API calls.
 
-### 4.2 Backend (API Server)
+### Backend (API Server)
 
 - **Technology Stack**: Node.js with Express.js
 - **Description**: The backend handles the application logic, data processing, and serves as an interface between the frontend and the database. It exposes RESTful APIs to:
@@ -235,17 +242,23 @@ The system is structured into modular components that work together to deliver t
   - Provide analytics data for the admin dashboard
   - Communicate with external AI services to generate profile summaries
 
-### 4.3 Database
+### Database
 
 - **Technology Stack**:
   - PostgreSQL for production
   - SQLite for local development and testing
 - **Description**: Stores structured information about students, professors, subjects, search logs, and admin analytics. Ensures data integrity and supports relational queries.
 
-### Layered Arquitecture
+### External Services
+
+External AI services are integrated to enhance the platform's capabilities:
+- OpenAI GPT-4o for generating professor profile summaries
+- OpenAI Embeddings for semantic search functionality
+
+### Layered Architecture
 ![Architecture](https://github.com/user-attachments/assets/ef11886d-3bde-4d0f-ae90-1c1fd6abca29)
 
-## 5. System Architecture Diagram and Justification
+## System Architecture Diagram and Justification
 
 ### Component Diagram
 ![Component Diagram](https://github.com/user-attachments/assets/b229194c-35a4-4bef-bc61-848bbc24addc)
@@ -268,4 +281,3 @@ The proposed system architecture follows a classic layered MVC model with a modu
 - **Performance and Analytics (NFR)**: By using a dedicated SearchLog entity and analytical endpoints, the system enables efficient tracking of user behavior (e.g., most-viewed professors, top subjects), fulfilling key non-functional requirements like observability and report generation.
 
 This architecture ensures that the system is easy to scale, adaptable to changes, and maintainable by different development teams in the future.
-
