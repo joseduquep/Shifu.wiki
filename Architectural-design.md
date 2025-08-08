@@ -33,7 +33,7 @@
 
 ---
 
-## 1.Scope
+## 1. Scope
 
 1.1 This MVP implements an internal LinkedIn-style platform for the professors in Universidad EAFIT, designed specifically for students and professors. It includes:
 
