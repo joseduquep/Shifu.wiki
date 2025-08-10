@@ -34,3 +34,27 @@ By centralizing this information in one place, the platform will support student
 ### People and project roles
 
  <img width="1016" height="117" alt="RolesP2" src="https://github.com/user-attachments/assets/e9278bfa-cdc7-4714-9edb-657c5521138d" />
+
+### Description of the interaction process
+
+Students
+
+- Sign in to the platform with their university credentials.
+- Search for professors by name, subject area, academic program, or keywords.
+- View each professor’s profile, including academic background, degrees, experience, courses taught, schedules, and reviews from other students.
+- Save favorite profiles for future reference.
+- Share feedback about courses they have taken, following university guidelines.
+
+Professors
+
+- Sign in with their university credentials.
+- Update their professional and academic details (education, degrees, experience, publications, research areas).
+- Publish the list of courses they teach, with schedules and delivery methods (on-campus, online, or hybrid).
+- 8Receive contact requests for mentoring or academic collaboration.
+
+Administrative Staff
+- Sign in with special management access.
+- Review and approve professor information to ensure it is correct.
+- Manage the professor database by adding or removing profiles as faculty changes occur.
+- Generate reports on platform usage, popular courses, and interaction statistics.
+- Oversee usage policies, comment moderation, and information updates.
