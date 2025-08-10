@@ -142,6 +142,20 @@ Link: https://regcourse.com/
 
 <img width="1342" height="626" alt="Captura de pantalla 2025-08-09 224807" src="https://github.com/user-attachments/assets/30d080af-4c8f-4a21-b8c8-c92ab3538b04" />
 
+- Profesores universidad de los andes:
+The Law School's mission is to consolidate a diverse academic community and recruit faculty members to contribute to the quality training of competent and ethical lawyers.
+
+Link: https://derecho.uniandes.edu.co/profesores/?_sft_tipo_de_profesor=profesores-de-planta
+
+How we differ: We are different in that the Andes professor platform does not have access to the profiles of full-time professors, only to full-time professors.
+
+Full-time professors:
+
+<img width="1899" height="917" alt="Captura de pantalla 2025-08-09 230542" src="https://github.com/user-attachments/assets/ccf0d747-4d00-445f-b9b0-af005e7e7de5" />
+
+Professors:
+
+<img width="1912" height="963" alt="Captura de pantalla 2025-08-09 230709" src="https://github.com/user-attachments/assets/021f5170-f710-4cad-949b-5fd28d9b2675" />
 
 
 
