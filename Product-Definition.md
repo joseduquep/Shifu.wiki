@@ -50,7 +50,7 @@ Professors
 - Sign in with their university credentials.
 - Update their professional and academic details (education, degrees, experience, publications, research areas).
 - Publish the list of courses they teach, with schedules and delivery methods (on-campus, online, or hybrid).
-- 8Receive contact requests for mentoring or academic collaboration.
+- Receive contact requests for mentoring or academic collaboration.
 
 Administrative Staff
 - Sign in with special management access.
