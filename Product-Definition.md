@@ -31,9 +31,6 @@ We propose the development of a web application called “Shifu EAFIT – Academ
 
 By centralizing this information in one place, the platform will support students in making informed academic decisions, choosing courses and instructors that align with their goals, and fostering meaningful academic and professional connections from the undergraduate stage onwards.
 
+### People and project roles
 
-
-
-
-
-
+ <img width="1016" height="117" alt="RolesP2" src="https://github.com/user-attachments/assets/e9278bfa-cdc7-4714-9edb-657c5521138d" />
