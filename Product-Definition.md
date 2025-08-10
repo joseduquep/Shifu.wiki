@@ -125,12 +125,18 @@ Administrative Staff
 
 - RateMyProfessors (RMP): is a website where students can rate and comment on their university professors. It allows anyone — not just students — to post        anonymous opinions about the quality, difficulty, and teaching style of instructors. It is very popular in the United States, Canada, and the United Kingdom, with more than 1.7 million professors evaluated and 19 million ratings.
 
+How we differ:
+Unlike RateMyProfessors, our platform focuses exclusively on one university (EAFIT), ensuring that the information is centralized and highly relevant. The parent organization controls the platform, allowing sensitive information in each review to be monitored and approved. Reviews remain 100% anonymous, but with oversight to maintain accuracy and respect. In addition, our platform serves both academic and professional networking purposes, and is accessible globally, not limited to one country.
+
 Link: https://www.ratemyprofessors.com/
 
 
 <img width="1345" height="592" alt="Captura de pantalla 2025-08-09 223930" src="https://github.com/user-attachments/assets/b24e6362-a826-4bd8-9ea0-cde98d08de62" />
 
 - RegCourse: A digital platform (website and mobile app) developed mainly in Hong Kong that allows university students to share their learning reflections and build a mutual support community. It includes features such as course discussions, experience sharing, buying and selling personal items, and forming student interest groups.
+
+How we differ:
+While RegCourse is a broad student community platform, our system is specialized in providing detailed, verified academic and professional profiles of professors from a single institution (EAFIT). The platform is fully managed by the university, ensuring sensitive information in reviews is moderated, and maintaining 100% anonymous feedback. Unlike RegCourse, our tool is also designed for academic and business purposes, and is open to a global audience beyond Colombia.
 
 Link: https://regcourse.com/
 
