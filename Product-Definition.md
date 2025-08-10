@@ -117,6 +117,25 @@ Administrative Staff
 
 - Academic Mentorship: A relationship in which a professor guides and advises a student in research, professional development, or specialized academic training.
 
+### Functional Requirements
+
+
+
+### Background exploration
+
+- RateMyProfessors (RMP): is a website where students can rate and comment on their university professors. It allows anyone — not just students — to post        anonymous opinions about the quality, difficulty, and teaching style of instructors. It is very popular in the United States, Canada, and the United Kingdom, with more than 1.7 million professors evaluated and 19 million ratings.
+
+Link: https://www.ratemyprofessors.com/
+
+
+<img width="1345" height="592" alt="Captura de pantalla 2025-08-09 223930" src="https://github.com/user-attachments/assets/b24e6362-a826-4bd8-9ea0-cde98d08de62" />
+
+- RegCourse: A digital platform (website and mobile app) developed mainly in Hong Kong that allows university students to share their learning reflections and build a mutual support community. It includes features such as course discussions, experience sharing, buying and selling personal items, and forming student interest groups.
+
+Link: https://regcourse.com/
+
+<img width="1342" height="626" alt="Captura de pantalla 2025-08-09 224807" src="https://github.com/user-attachments/assets/30d080af-4c8f-4a21-b8c8-c92ab3538b04" />
+
 
 
 
