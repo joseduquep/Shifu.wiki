@@ -80,3 +80,37 @@ Administrative Staff
 - Manage the professor database by adding or removing profiles as faculty changes occur.
 - Generate reports on platform usage, popular courses, and interaction statistics.
 - Oversee usage policies, comment moderation, and information updates.
+
+### Glossary
+
+User: A person who interacts with the platform to consult, register, or manage information, according to the permissions and functions assigned to them.
+
+Student: A member of the academic community enrolled in a degree or training program at the university.
+
+Professor: A professional who teaches courses and engages in academic and research activities within the university.
+
+Administrative Staff: A person responsible for managing internal processes, validating information, and overseeing the university’s data and resources.
+
+Student User: A platform role assigned to students, allowing them to search for and access information about professors, courses, schedules, and evaluations, as well as provide feedback.
+
+Professor User: A platform role assigned to professors, enabling them to register and update their professional information, publish courses, and receive academic contact requests.
+
+Academic Platform: A digital system that centralizes and organizes information related to the academic environment, allowing different types of users to access, search, and manage data.
+
+Professor Profile: A set of data describing a professor’s academic, professional, and teaching background, including degrees, experience, publications, research areas, courses taught, and available schedules.
+
+Professor Evaluation: Feedback provided by students regarding a professor’s performance in delivering courses, based on criteria such as clarity, teaching methodology, punctuality, subject knowledge, and willingness to answer questions.
+
+Institutional Credentials: Username and password assigned by the university to members of the academic community (students, professors, and administrative staff) for accessing internal services and platforms.
+
+Academic Database: A structured digital collection of information that stores and organizes data related to professors, their courses, schedules, and evaluations, enabling efficient search and retrieval.
+
+Administrative User: A person responsible for managing, validating, and updating information on the platform, as well as overseeing compliance with usage policies and moderating user interactions.
+
+Advanced Search: A tool within the platform that allows users to filter professors based on specific criteria such as name, field of expertise, academic program, or keywords.
+
+Academic Mentorship: A relationship in which a professor guides and advises a student in research, professional development, or specialized academic training.
+
+
+
+
