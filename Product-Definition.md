@@ -35,6 +35,28 @@ By centralizing this information in one place, the platform will support student
 
  <img width="1016" height="117" alt="RolesP2" src="https://github.com/user-attachments/assets/e9278bfa-cdc7-4714-9edb-657c5521138d" />
 
+
+### Target audience and context
+
+Student:
+
+-View, filter, and search professor profiles using natural language.
+
+-Receive information: profiles and automatically generated summaries.
+
+Professor:
+
+-Create and edit their academic profile with subjects, experience, links, type of subject, etc.
+
+-Information stored in the database.
+
+Administrator:
+
+-Access the dashboard with statistics: most viewed profiles, frequent searches, information gaps, etc.
+
+<img width="962" height="726" alt="DiagramContext" src="https://github.com/user-attachments/assets/12fc29ae-26ad-4566-b6ae-da9bbff883ba" />
+
+
 ### Description of the interaction process
 
 Students
