@@ -9,9 +9,9 @@
     1.4 [Description of the interaction process](#description-of-the-interaction-process)  
     1.5 [Glossary of terms](#glossary-of-terms)
 
-2. [Determining Needs](#determining-needs)
-    2.1 [Functional requirements](#functional-requirements)
-    2.2 [Background exploration](#background-exploration)
+2. [Determining Needs](#determining-needs)  
+    2.1 [Functional requirements](#functional-requirements)  
+    2.2 [Background exploration](#background-exploration)  
 
 
 
