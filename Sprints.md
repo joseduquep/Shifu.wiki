@@ -344,6 +344,16 @@ In the live pitch, cover:
   - **Interactive prototypes**.  
 - **Similar applications** and our **competitive advantage**.  
 - **Backlog** overview and **Sprint-1 plan**.
+## **Team** 👥
+
+| GitHub | Name | Role |
+|---|---|---|
+| **@joseduquep** | José Duque | Scrum Master / Architect |
+| **@Arestrep12** | Alejandro Restrepo | Programmer / UX |
+| **@IsaM016** | Isa Mendoza | Frontend Developer |
+| **@CesarMontoyag1** | César Montoya | Backend Developer |
+| **@NicoHurtado** | Nicolás Hurtado | Tester / Product Designer |
+
 
 ---
 
