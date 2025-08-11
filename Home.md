@@ -1,4 +1,4 @@
-# 🎓 Shifu EAFIT — Academic Faculty Platform
+# 🎓 Shifu EAFIT — Faculty Platform
 
 > **A modern, AI-assisted directory to discover professors, decide smarter, and connect faster.**
 
