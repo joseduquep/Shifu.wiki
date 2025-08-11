@@ -1,56 +1,53 @@
 # Sprint 0 — Master Product Definition
 
-> **Repo:** https://github.com/joseduquep/Shifu  
-> **Wiki:** https://github.com/joseduquep/Shifu/wiki
 
----
+<details> <summary><strong>Table of Contents</strong> (click to expand)</summary>
 
-## Table of Contents
+1. <a href="#deliverable-0">Deliverable 0</a>  
+   1.1 <a href="#repositories-and-wiki">Repositories and Wiki</a>  
+   1.2 <a href="#client-agreements-summary">Client Agreements (summary)</a>  
+   1.3 <a href="#ceremony-evidence">Ceremony Evidence</a>
 
-1. [Deliverable 0](#deliverable-0)  
-   1.1 [Repositories and Wiki](#repositories-and-wiki)  
-   1.2 [Client Agreements (summary)](#client-agreements-summary)  
-   1.3 [Ceremony Evidence](#ceremony-evidence)
+2. <a href="#product-definition-rubric">Product Definition (Rubric)</a>  
+   2.1 <a href="#1-project-overview">Project Overview</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.1.1 <a href="#11-problem-and-software-solution">Problem and software solution</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.1.2 <a href="#12-people-and-project-roles">People and project roles</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.1.3 <a href="#13-target-audience-and-context">Target audience and context</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.1.4 <a href="#14-description-of-the-interaction-process">Description of the interaction process</a>  
+   2.2 <a href="#2-determining-needs">Determining Needs</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.2.1 <a href="#21-functional-requirements-from-backlog">Functional Requirements (from backlog)</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;2.2.2 <a href="#22-background-exploration">Background exploration</a>
 
-2. [Product Definition (Rubric)](#product-definition-rubric)  
-   2.1 [Project Overview](#1-project-overview)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.1.1 [Problem and software solution](#11-problem-and-software-solution)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.1.2 [People and project roles](#12-people-and-project-roles)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.1.3 [Target audience and context](#13-target-audience-and-context)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.1.4 [Description of the interaction process](#14-description-of-the-interaction-process)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.1.5 [Glossary](#15-glossary)  
-   2.2 [Determining Needs](#2-determining-needs)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.2.1 [Functional Requirements (from backlog)](#21-functional-requirements-from-backlog)  
-   &nbsp;&nbsp;&nbsp;&nbsp;2.2.2 [Background exploration](#22-background-exploration)
+3. <a href="#3-user-story-mapping-and-product-backlog">User Story Mapping and Product Backlog</a>  
+   3.1 <a href="#31-story-mapping">Story Mapping</a>  
+   3.2 <a href="#32-product-backlog">Product Backlog</a>  
+   3.3 <a href="#33-sprint-1-planning">Sprint 1 Planning</a>
 
-3. [User Story Mapping and Product Backlog](#3-user-story-mapping-and-product-backlog)  
-   3.1 [Story Mapping](#31-story-mapping)  
-   3.2 [Product Backlog](#32-product-backlog)  
-   3.3 [Sprint 1 Planning](#33-sprint-1-planning)
+4. <a href="#architecture-design">Architecture Design</a>  
+   4.1 <a href="#1-scope">Scope</a>  
+   4.2 <a href="#2-system-dimensions-and-non-functional-requirements">System Dimensions and Non-Functional Requirements</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.1 <a href="#21-expected-usage">Expected Usage</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.2 <a href="#22-performance--availability">Performance &amp; Availability</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.3 <a href="#23-security-requirements">Security Requirements</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.4 <a href="#24-usability--accessibility">Usability &amp; Accessibility</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.5 <a href="#25-maintainability--scalability">Maintainability &amp; Scalability</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2.6 <a href="#26-other-requirements">Other Requirements</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.1 <a href="#logical-database-requirements-ldr">Logical Database Requirements (LDR)</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.2 <a href="#usability-requirements">Usability Requirements</a>  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.3 <a href="#design-constraints-dc">Design Constraints (DC)</a>  
+   4.3 <a href="#3-domain-modeling">Domain Modeling</a>  
+   4.4 <a href="#4-component-description">Component Description</a>  
+   4.5 <a href="#5-system-architecture-diagram-and-justification">System Architecture Diagram and Justification</a>
 
-4. [Architecture Design](#architecture-design)  
-   4.1 [Scope](#1-scope)  
-   4.2 [System Dimensions and Non-Functional Requirements](#2-system-dimensions-and-non-functional-requirements)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.1 [Expected Usage](#21-expected-usage)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.2 [Performance & Availability](#22-performance--availability)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.3 [Security Requirements](#23-security-requirements)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.4 [Usability & Accessibility](#24-usability--accessibility)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.5 [Maintainability & Scalability](#25-maintainability--scalability)  
-   &nbsp;&nbsp;&nbsp;&nbsp;4.2.6 [Other Requirements](#26-other-requirements)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.1 [Logical Database Requirements (LDR)](#logical-database-requirements-ldr)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.2 [Usability Requirements](#usability-requirements)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.6.3 [Design Constraints (DC)](#design-constraints-dc)  
-   4.3 [Domain Modeling](#3-domain-modeling)  
-   4.4 [Component Description](#4-component-description)  
-   4.5 [System Architecture Diagram and Justification](#5-system-architecture-diagram-and-justification)
+5. <a href="#interface-design">Interface Design</a>  
+   5.1 <a href="#prototype-interactive">Prototype (interactive)</a>  
+   5.2 <a href="#prototype-test-initial">Prototype test (initial)</a>
 
-5. [Interface Design](#interface-design)  
-   5.1 [Prototype (interactive)](#prototype-interactive)  
-   5.2 [Prototype test (initial)](#prototype-test-initial)
+6. <a href="#presentation-sprint-0-pitch">Presentation (Sprint 0 pitch)</a>
 
-6. [Presentation (Sprint 0 pitch)](#presentation-sprint-0-pitch)
+7. <a href="#appendix--quick-links">Appendix — Quick Links</a>
 
-7. [Appendix — Quick Links](#appendix--quick-links)
+</details>
 
 ---
 
@@ -61,20 +58,19 @@
 - **Wiki home:** https://github.com/joseduquep/Shifu/wiki
 
 ### Client Agreements (summary)
-- **Scope & boundaries.** MVP includes authentication (students/professors/admin), professor profiles, filters/semantic search, AI summaries, and admin metrics. 
- ***Social features, comments, and real-time chat are **out of scope** for MVP.  
-- **Communication.** Weekly stakeholder checkpoints; ad-hoc syncs via Teams/Discord. Source of truth: GitHub Projects + Wiki.  
+- **Scope & boundaries.** MVP includes authentication (students/professors/admin), professor profiles, filters/semantic search, AI summaries, and admin metrics. Social features, comments, and real-time chat are **out of scope** for MVP.  
+- **Communication.** Weekly stakeholder checkpoints; ad-hoc syncs via Teams/Meet. Source of truth: GitHub Projects + Wiki.  
 - **Cadence.** Two-week sprints; Sprint Reviews with stakeholders; internal Retrospectives.  
-- **Acceptance.** Stories accepted against written AC (Given/When/Then).
+- **Acceptance.** Stories accepted against written AC (Given/When/Then) and DoD (code reviewed, tests pass, CI green, demoable).  
+- **SLAs.** Stakeholder feedback within 48h after reviews; team responses within 24h on business days.
 
 ### Ceremony Evidence
-- **Project kickoff / client discovery**  
-  
-<img width="1600" height="817" alt="image" src="https://github.com/user-attachments/assets/e754cc07-2fed-44e5-953a-fdf650281936" />
+- **Project kickoff / client discovery**
 
+- **Requirements elicitation workshop**
 
 - **Story-mapping session**  
-  <img width="1448" height="735" alt="User Story Map" src="https://github.com/user-attachments/assets/199eef52-425b-4100-a1cc-250f006052d8" />  
+  <img width="1448" height="735" alt="User Story Map" src="https://github.com/user-attachments/assets/199eef52-425b-4100-a1cc-250f006052d8" />
 
 - **Architecture workshop**  
   ![Architecture (Layered)](https://github.com/user-attachments/assets/ef11886d-3bde-4d0f-ae90-1c1fd6abca29)  
@@ -83,25 +79,22 @@
 - **Prototype review/test with users**  
   ![Landing page](https://github.com/user-attachments/assets/56b12bfa-79bc-411b-be72-39d1242f6beb)  
   ![Login](https://github.com/user-attachments/assets/b92890bc-e8c1-4c0a-abdc-847dcc7be2a9)  
-  ![Sign up](https://github.com/user-attachments/assets/66ab21f5-0a36-4d71-9961-2f878de8835b)  
-  _Paste session evidence here_
+  ![Sign up](https://github.com/user-attachments/assets/66ab21f5-0a36-4d71-9961-2f878de8835b)
 
-- **Sprint 0 review & retrospective**  
-  _Paste evidence here_
+- **Sprint 0 review & retrospective**
 
-- **Team meeting photo (evidence)**  
-  _Paste your Meet/Teams screenshot here_
+- **Team meeting photo (evidence)**
 
 ---
 
 ## Product Definition (Rubric)
 
-### 1. Project Overview
+### 1 Project Overview
 
 #### 1.1 Problem and software solution
 **Problem.** EAFIT lacks a centralized, up-to-date platform with comprehensive academic/professional information about all professors. Students struggle to choose courses/instructors, discover mentors, and build early professional connections.
 
-**Solution.** **Shifu** consolidates verified professor profiles (background, degrees, research interests, courses taught, schedules, links), supports filters and semantic search, and offers AI-generated summaries. Students make informed choices and connect with professors; admins analyze usage to identify gaps.
+**Solution.** **Shifu EAFIT – Academic Faculty Platform** consolidates verified professor profiles (background, degrees, research interests, courses taught, schedules, links), supports filters and semantic search, and offers AI-generated summaries. Students make informed choices and connect with professors; admins analyze usage to identify gaps.
 
 #### 1.2 People and project roles
 | GitHub user | Role |
@@ -139,12 +132,9 @@ _Context diagram_
 3) Manage professor database and changes.  
 4) Generate usage reports and ensure policy compliance.
 
-#### 1.5 Glossary
-_User, Student, Professor, Administrative Staff, Student User, Professor User, Academic Platform, Professor Profile, Professor Evaluation, Institutional Credentials, Academic Database, Administrative User, Advanced Search, Academic Mentorship._
-
 ---
 
-### 2. Determining Needs
+### 2 Determining Needs
 
 #### 2.1 Functional Requirements (from backlog)
 | ID | Title | MoSCoW |
@@ -164,6 +154,11 @@ _User, Student, Professor, Administrative Staff, Student User, Professor User, A
 | FR13 | Authentication & Role-Based Access | Must Have |
 | FR14 | External links in teacher profile | Should Have |
 | FR15 | Web notifications for favourites | Should Have |
+| FR16 | Share professor profile  | Should Have |
+| FR17 | Search by research area/keywords | Must Have |
+| FR18 | Multi-language support (EN/ES) | Could Have |
+| FR19 | Admin bulk import/update of professor data | Should Have |
+| FR20 | Track and display profile view counts | Could Have |
 
 
 #### 2.2 Background exploration
@@ -182,7 +177,7 @@ _User, Student, Professor, Administrative Staff, Student User, Professor User, A
 
 ---
 
-## 3. User Story Mapping and Product Backlog
+## 3 User Story Mapping and Product Backlog
 
 ### 3.1 Story Mapping
 - **Miro board:** [Open board](https://miro.com/welcomeonboard/U3JSbkxCQXZYY1o1SDRYWnpFbU1keFltMXAvOUR2TjRBNFFVbEpHRlFPK3lvTmYxUlNWaVpMdDhqQzhBajJ0MWJiOFJzeXpUTm9sSnQ4RzNXaWFCbzVWMGk4eGZIeGsxY05Wc0F2TjdCVEdpZkcvR2lIb2tmQ0doWDdHSEM5ZlZBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=512668005349)  
@@ -190,7 +185,8 @@ _User, Student, Professor, Administrative Staff, Student User, Professor User, A
 
 ### 3.2 Product Backlog
 - Available in **GitHub → Projects** for this repo.  
-https://github.com/users/joseduquep/projects/1
+  _Screenshot (for traceability):_  
+  ![Backlog](https://github.com/user-attachments/assets/0b0c7eb3-4c4b-436e-a3ac-3fd0cbe8a89b)
 
 ### 3.3 Sprint 1 Planning
 **Story point scale:** Fibonacci (1, 2, 3, 5, 8).
@@ -202,6 +198,30 @@ https://github.com/users/joseduquep/projects/1
 | **FR02 View all teacher profiles** | First value for students | @IsaM016 | 5 |
 | **FR03 Filters by program/course/semester** | Essential discovery UX | @Arestrep12, @CesarMontoyag1 | 5 |
 | **FR05 Modern & accessible UI** | UX baseline + accessibility | @NicoHurtado, @Arestrep12 | 3 |
+
+**Tasks & Acceptance Criteria (summary)**
+
+- **FR13 Authentication & RBAC (8)**  
+  **Tasks:** Configure JWT auth; role model (Student/Professor/Admin); protected endpoints; session checks on frontend; basic login wiring; CI secrets handling.  
+  **AC:** valid login issues a secure JWT; forbidden endpoints return 403; admin token grants `/admin/*`.
+
+- **FR01 Register as professor (5)**  
+  **Tasks:** Form with CC + EAFIT ID; validation (basic); profile baseline (name, subjects, bio, links); success page.  
+  **AC:** valid CC/EAFIT ID creates profile; missing required fields show inline errors.
+
+- **FR02 View all teacher profiles (5)**  
+  **Tasks:** List endpoint; card grid; pagination; profile detail shell.  
+  **AC:** list shows name/subjects/link to detail; large sets paginate correctly.
+
+- **FR03 Filters (5)**  
+  **Tasks:** Backend query params; UI filters; combined filters; empty state.  
+  **AC:** results reflect filters; empty state rendered when no matches.
+
+- **FR05 Modern & accessible UI (3)**  
+  **Tasks:** Bootstrap baseline; responsive grid; contrast & keyboard navigation checks; reusable layout.  
+  **AC:** responsive across devices; logical/visible focus order.
+
+> **Note:** FR04 *Verify teacher identity* remains **Must Have** and is planned for **Sprint 2** to extend FR01.
 
 ---
 
@@ -316,8 +336,7 @@ _Screens (samples)_
 - **Method:** task-based walkthrough on the prototype; think-aloud; 15-min per participant.  
 - **Key tasks:** register as professor; browse profiles; filter by program/semester; open profile detail; understand AI summary.  
 - **Metrics:** task completion, errors, satisfaction (1–5).  
-- **Decision:** iterate on filters clarity; ensure contrast and keyboard navigation.  
-- _Paste actual session notes/evidence here._
+- **Decision:** iterate on filters clarity; ensure contrast and keyboard navigation.
 
 ---
 
