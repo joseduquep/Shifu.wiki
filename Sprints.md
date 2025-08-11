@@ -3,7 +3,7 @@
 
 <details> <summary><strong>Table of Contents</strong> (click to expand)</summary>
 
-1. <a href="#deliverable-0">Deliverable 0</a>  
+1. <a href="#deliverable-0">Context</a>  
    1.1 <a href="#repositories-and-wiki">Repositories and Wiki</a>  
    1.2 <a href="#client-agreements-summary">Client Agreements (summary)</a>  
    1.3 <a href="#ceremony-evidence">Ceremony Evidence</a>
@@ -51,11 +51,7 @@
 
 ---
 
-## Deliverable 0
-
-### Repositories and Wiki
-- **Main repo:** https://github.com/joseduquep/Shifu  
-- **Wiki home:** https://github.com/joseduquep/Shifu/wiki
+## Context
 
 ### Client Agreements (summary)
 - **Scope & boundaries.** MVP includes authentication (students/professors/admin), professor profiles, filters/semantic search, AI summaries, and admin metrics. Social features, comments, and real-time chat are **out of scope** for MVP.  
@@ -67,7 +63,8 @@
 ### Ceremony Evidence
 - **Project kickoff / client discovery**
 
-- **Requirements elicitation workshop**
+<img width="1600" height="817" alt="image" src="https://github.com/user-attachments/assets/a7c5fdcd-b5ed-4a44-ad37-0e6f43dd365d" />
+
 
 - **Story-mapping session**  
   <img width="1448" height="735" alt="User Story Map" src="https://github.com/user-attachments/assets/199eef52-425b-4100-a1cc-250f006052d8" />
@@ -80,10 +77,6 @@
   ![Landing page](https://github.com/user-attachments/assets/56b12bfa-79bc-411b-be72-39d1242f6beb)  
   ![Login](https://github.com/user-attachments/assets/b92890bc-e8c1-4c0a-abdc-847dcc7be2a9)  
   ![Sign up](https://github.com/user-attachments/assets/66ab21f5-0a36-4d71-9961-2f878de8835b)
-
-- **Sprint 0 review & retrospective**
-
-- **Team meeting photo (evidence)**
 
 ---
 
@@ -356,5 +349,5 @@ In the live pitch, cover:
 ## Appendix — Quick Links
 - **Repo:** https://github.com/joseduquep/Shifu  
 - **Wiki:** https://github.com/joseduquep/Shifu/wiki  
-- **Story map (Miro):** link above  
+- **Story map (Miro):** https://miro.com/app/board/uXjVJVEerQU=/?share_link_id=941811736096
 - **Live prototype:** https://clever-conkies-2df221.netlify.app
