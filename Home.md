@@ -67,15 +67,16 @@ Students often lack a single, reliable place to understand **who teaches what**,
 
 ---
 
-## Team
+## **Team** 👥
 
-| GitHub | Role |
-|---|---|
-| **@joseduquep** | Scrum Master / Architect |
-| **@Arestrep12** | Programmer / UX |
-| **@IsaM016** | Frontend Developer |
-| **@CesarMontoyag1** | Backend Developer |
-| **@NicoHurtado** | Tester / Product Designer |
+| GitHub | Name | Role |
+|---|---|---|
+| **@joseduquep** | José Duque | Scrum Master / Architect |
+| **@Arestrep12** | Alejandro Restrepo | Programmer / UX |
+| **@IsaM016** | Isa Mendoza | Frontend Developer |
+| **@CesarMontoyag1** | César Montoya | Backend Developer |
+| **@NicoHurtado** | Nicolás Hurtado | Tester / Product Designer |
+
 
 ---
 
