@@ -50,7 +50,7 @@
 
 7. [Appendix — Quick Links](#appendix--quick-links)
 
-
+---
 
 ### Client Agreements (summary)
 - **Scope & boundaries.** MVP focuses on: authentication (students/professors/admin), professor profiles, filters/semantic search, AI summaries, and admin metrics. Social features, comments, and real-time chat are out of scope for MVP.
