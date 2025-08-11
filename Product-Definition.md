@@ -13,7 +13,7 @@
     2.1 [Functional requirements](#functional-requirements)  
     2.2 [Background exploration](#background-exploration)  
 
-
+3. [User Story Mapping and Product Backlog](#user-story-mapping-and-product-backlog) 
 
 ---
 
@@ -158,4 +158,20 @@ Professors:
 <img width="1912" height="963" alt="Captura de pantalla 2025-08-09 230709" src="https://github.com/user-attachments/assets/021f5170-f710-4cad-949b-5fd28d9b2675" />
 
 
+## User Story Mapping and Product Backlog
 
+### Story Mapping
+Available at: [Miro Board Link](https://miro.com/welcomeonboard/U3JSbkxCQXZYY1o1SDRYWnpFbU1keFltMXAvOUR2TjRBNFFVbEpHRlFPK3lvTmYxUlNWaVpMdDhqQzhBajJ0MWJiOFJzeXpUTm9sSnQ4RzNXaWFCbzVWMGk4eGZIeGsxY05Wc0F2TjdCVEdpZkcvR2lIb2tmQ0doWDdHSEM5ZlZBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=512668005349)  
+
+![User Story Map](https://github.com/user-attachments/assets/005f9e02-c886-4838-a8c5-fb6167809f7c)
+
+---
+
+### Backlog
+Available in **Projects** section and at: [Miro Board Link](https://miro.com/welcomeonboard/U3JSbkxCQXZYY1o1SDRYWnpFbU1keFltMXAvOUR2TjRBNFFVbEpHRlFPK3lvTmYxUlNWaVpMdDhqQzhBajJ0MWJiOFJzeXpUTm9sSnQ4RzNXaWFCbzVWMGk4eGZIeGsxY05Wc0F2TjdCVEdpZkcvR2lIb2tmQ0doWDdHSEM5ZlZBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=512668005349)  
+
+---
+
+### Sprint 1 Planning
+Available in the **Planning** window inside the **Projects** section.
+ 
