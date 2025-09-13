@@ -71,6 +71,16 @@ _Áreas administrativas de la universidad_
 * La plataforma puede servir como un recurso complementario para mostrar la calidad del cuerpo docente, fortaleciendo la transparencia y atracción de nuevos estudiantes.
 
 
+Clientes objetivo
+
+El principal cliente objetivo son los estudiantes de la Universidad EAFIT, tanto de pregrado como de posgrado, quienes necesitan información más completa y accesible sobre los profesores para tomar decisiones académicas mejor fundamentadas. Actualmente, muchos de ellos recurren a grupos informales de WhatsApp, foros o recomendaciones entre compañeros para conocer la forma de enseñanza y trayectoria de los docentes, lo que refleja una carencia de información oficial centralizada.
+
+Un segundo grupo lo constituyen los nuevos estudiantes, que requieren orientación al inicio de su vida universitaria. Contar con un perfil detallado de los docentes les permite adaptarse más rápidamente al entorno académico y tomar decisiones más seguras al momento de seleccionar asignaturas.
+
+De manera complementaria, los profesores de cátedra y planta también forman parte de los clientes objetivos. Para ellos, la plataforma representa un medio para proyectar su perfil académico de manera organizada y visible, lo cual es especialmente relevante en el caso de los docentes de cátedra, quienes actualmente no tienen un espacio de difusión dentro de la página oficial de la universidad.
+
+
+
 
 ## Sección 4. Producto o Servicio
 *(Por completar en este sprint. Incluir descripción, propuesta de valor y ciclo de vida del producto.)*
