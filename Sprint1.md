@@ -46,7 +46,7 @@ En este contexto, se identifica una oportunidad clara: no existe en EAFIT una pl
 
 El mercado se segmenta principalmente en:
 
-__Estudiantes actuales de pregrado y posgrado__
+_Estudiantes actuales de pregrado y posgrado_
 
 * Necesitan información clara y organizada sobre los profesores para tomar decisiones informadas al momento de matricular materias, y realizar la selección de horario.
 
@@ -66,7 +66,7 @@ _Profesores (planta y cátedra)_
 
 _Áreas administrativas de la universidad_
 
-* La plataforma representa la recopilación y consolidación del trabajo realizado por las áreas administrativas a lo largo de los años. Quienes han buscado implemmentar un sistema similar, pero que, debido a limitaciones de tiempo y a la necesidad de atender otros procesos de mayor prioridad, este trabajo no ha podido implementarse de manera completa ni optimizada.
+* La plataforma representa la recopilación y consolidación del trabajo realizado por las áreas administrativas a lo largo de los años, quienes han buscado ejecutar un sistema similar, pero que, debido a limitaciones de tiempo y a la necesidad de atender otros procesos de mayor prioridad, este trabajo no ha podido implementarse de manera completa ni optimizada.
 
 * La plataforma puede servir como un recurso complementario para mostrar la calidad del cuerpo docente, fortaleciendo la transparencia y atracción de nuevos estudiantes.
 
