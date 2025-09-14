@@ -20,12 +20,75 @@ Este documento corresponde al **Sprint 1** Plan de Negocios, Implementación, Ca
 ---
 
 ## Sección 1. Resumen Ejecutivo
-*(Por completar en este sprint. Incluir propuesta de valor y descripción breve del negocio.)*
+### Descripción del Negocio: Shifu es una plataforma web diseñada como un “LinkedIn interno” para la comunidad de EAFIT que centraliza y muestra perfiles académicos verificados de todos los profesores (planta y cátedra). Su propósito es que los estudiantes puedan explorar, comparar y seleccionar docentes y materias con información completa (materias dictadas, horarios históricos, formación, experiencia y enlaces profesionales), La plataforma incorpora búsqueda en lenguaje natural potenciada por Inteligencia Artificial y funcionalidades pensadas para estudiantes, como marcar profesores como favoritos para recibir notificaciones sobre sus clases y actualizaciones profesionales, mientras la universidad mantiene gobernanza y control sobre la calidad de los datos.
 
+### Fundadores / Equipo de Gestión: Equipo formado por estudiantes de Ingeniería de Sistemas de EAFIT con roles distribuidos: Product Owner (coordinación con la universidad), desarrolladores frontend y backend, ingeniero de datos/IA (resúmenes y embeddings), responsable DevOps (despliegue y CI/CD) y enlace administrativo institucional (verificación de docentes). El equipo combina experiencia práctica en desarrollo web, integración de APIs y metodologías ágiles (sprints), con acceso directo a usuarios reales para validación continua.
+
+### Productos / Servicios
+- ** Perfiles docentes verificados: foto, cargos, formación, experiencia, materias impartidas (con semestres), tipo de materia (NFI/electiva/obligatoria), tiempo en EAFIT y enlaces profesionales.
+- ** Perfiles de estudiante: registro con nombre, ID EPIK, carrera y semestre.
+- ** Exploración y filtros avanzados: búsqueda por nombre, materia/código, carrera, tipo de materia, semestre, y tiempo en EAFIT.
+- ** Búsqueda semántica con IA: consultas en lenguaje natural y resultados ordenados por similitud.
+- ** Resumen automático de perfil: textos sintetizados por IA para lectura rápida.
+- ** Notificaciones de favoritos: Notificaciones automáticas de las clases y logros de tus profesores favoritos.
+- ** Dashboard administrativo: métricas de uso (profesores más buscados, materias sin responsable, términos de búsqueda frecuentes).
+- ** Política de privacidad: La universidad podrá tener acceso total a la cuenta de los usuarios, tanto estudiantes como profesores para garantizar el control y la veracidad de la información.
+
+### Mercado Objetivo 
+- Estudiantes de pregrado y posgrado de la universidad EAFIT que necesitan información confiable para elegir materias y buscar mentores.
+- Profesores de planta y cátedra (visibilidad y gestión de su perfil).
+- Personal administrativo (planificación curricular, detección de vacíos).
+
+### Competencia
+
+- **Directorio oficial EAFIT**: fuente institucional confiable pero limitada; muestra perfiles estáticos de planta con datos básicos y no incluye cátedra ni detalles prácticos (materias históricas, horarios), ni mucho menos funciones especiales para los estudiantes.
+
+- **Universidad de los Andes / Harvard / MIT**: directorios académicos exhaustivos que resaltan publicaciones y trayectoria investigativa. Muy rigurosos, pero orientados a perfil académico; no atienden la necesidad estudiantil de información práctica y contextual sobre docencia.
+
+- **RateMyProfessor (y plataformas similares)**: alto volumen de opiniones estudiantiles útiles para percepción, pero sin veracidad institucional y con riesgo reputacional por contenido subjetivo, dicho contenido es controversial y no apto con la reputación del docente.
+
+**Diferenciador de Shifu:** combina veracidad institucional (verificación) + cobertura completa (planta + cátedra) + enfoque práctico para estudiantes (materias, horarios, notificaciones personalizadas para cada estudiante según sus profesores favoritos, búsqueda en lenguaje natural y resúmenes IA).
+
+**Claridad y realismo de objetivos:** los objetivos del MVP (registro y verificación, perfiles con campos mínimos, filtros básicos y políticas de privacidad) son realistas con el equipo actual; las metas a largo plazo (búsqueda semántica, dashboard e integraciones institucionales) son coherentes y dependen de los datos y la validación del piloto.
+
+### Objetivos a Corto y Largo Plazo:
+**Corto plazo: dar cumplimiento al (MVP / Sprint 1):** 
+- FR01 Register as professor.
+- FR02 View all teacher profiles.
+- FR06 Register as student.
+- FR07 Manage profile changes.
+
+**Largo plazo: dar cumplimiento a todos los MVP, entre estos incluidos:**
+- FR04 Verify teacher identity.
+- FR05 Modern and accessible UI.
+- FR12 Detect information gaps.
+- FR15 web notifications for favourites
 ---
 
 ## Sección 2. Descripción del Negocio
-*(Por completar en este sprint. Incluir historia, antecedentes, misión, visión y valores.)*
+### Historia y Antecedentes: 
+
+Shifu surge como respuesta a una necesidad recurrente entre los estudiantes de la Universidad EAFIT: la falta de información centralizada, completa y accesible sobre los profesores, tanto de planta como de cátedra.
+Actualmente, el directorio institucional solo incluye a profesores de planta y presenta información limitada, lo que dificulta a los estudiantes tomar decisiones informadas sobre qué materias y docentes elegir.
+El proyecto nace en el marco de un curso universitario, con el objetivo de desarrollar un MVP funcional que sirva como punto de partida para una solución escalable a nivel institucional.
+
+### Misión y Visión:
+
+**Misión:** Entregar a la Universidad EAFIT, en el mes de noviembre, una plataforma digital confiable y accesible que centralice la información de los docentes. Nuestro propósito es brindar a estudiantes, profesores y administrativos una herramienta que mejore la transparencia, fortalezca la toma de decisiones académicas y siente las bases para la innovación en la gestión universitaria.
+
+**Visión:** Consolidar la plataforma, en el mediano plazo, como la herramienta oficial y principal de consulta docente en la Universidad EAFIT. Tras su lanzamiento inicial en noviembre, se proyecta un proceso de pruebas, retroalimentación y mejora continua que permita convertirla en un referente institucional innovador, adaptable y sostenible a lo largo del tiempo.
+
+### Valores:
+
+- Transparencia: La información proviene de fuentes institucionales verificadas.
+
+- Respeto: Se protege la reputación de los docentes y la potencia a través de la plataforma.
+
+- Innovación: Uso de herramientas de IA para facilitar la búsqueda y el descubrimiento de nuevos docentes.
+
+- Accesibilidad: Interfaz clara, simple y útil para toda la comunidad estudiantil.
+
+- Colaboración: Trabajo conjunto con profesores, administrativos y estudiantes para garantizar la calidad y actualización de la información.
 
 ---
 
@@ -84,7 +147,6 @@ Por último, los profesores de planta y cátedra también se incluyen dentro del
 
 **Análisis de competencia**
 
-Análisis de competencia
 
 El principal referente institucional en EAFIT es el directorio de profesores de planta disponible en la página oficial. Su fortaleza radica en la confiabilidad de la información, pues proviene directamente de la universidad; sin embargo, su alcance es limitado, ya que excluye a los docentes de cátedra y solo ofrece datos básicos de formación académica sin mostrar experiencia, intereses o detalles prácticos que faciliten la elección de materias.
 
