@@ -20,19 +20,24 @@ Este documento corresponde al **Sprint 1** Plan de Negocios, Implementación, Ca
 ---
 
 ## Sección 1. Resumen Ejecutivo
-### Descripción del Negocio: Shifu es una plataforma web diseñada como un “LinkedIn interno” para la comunidad de EAFIT que centraliza y muestra perfiles académicos verificados de todos los profesores (planta y cátedra). Su propósito es que los estudiantes puedan explorar, comparar y seleccionar docentes y materias con información completa (materias dictadas, horarios históricos, formación, experiencia y enlaces profesionales), La plataforma incorpora búsqueda en lenguaje natural potenciada por Inteligencia Artificial y funcionalidades pensadas para estudiantes, como marcar profesores como favoritos para recibir notificaciones sobre sus clases y actualizaciones profesionales, mientras la universidad mantiene gobernanza y control sobre la calidad de los datos.
 
-### Fundadores / Equipo de Gestión: Equipo formado por estudiantes de Ingeniería de Sistemas de EAFIT con roles distribuidos: Product Owner (coordinación con la universidad), desarrolladores frontend y backend, ingeniero de datos/IA (resúmenes y embeddings), responsable DevOps (despliegue y CI/CD) y enlace administrativo institucional (verificación de docentes). El equipo combina experiencia práctica en desarrollo web, integración de APIs y metodologías ágiles (sprints), con acceso directo a usuarios reales para validación continua.
+### Descripción del Negocio
+
+Shifu es una plataforma web diseñada como un “LinkedIn interno” para la comunidad de EAFIT que centraliza y muestra perfiles académicos verificados de todos los profesores (planta y cátedra). Su propósito es que los estudiantes puedan explorar, comparar y seleccionar docentes y materias con información completa (materias dictadas, horarios históricos, formación, experiencia y enlaces profesionales), La plataforma incorpora búsqueda en lenguaje natural potenciada por Inteligencia Artificial y funcionalidades pensadas para estudiantes, como marcar profesores como favoritos para recibir notificaciones sobre sus clases y actualizaciones profesionales, mientras la universidad mantiene gobernanza y control sobre la calidad de los datos.
+
+### Fundadores / Equipo de Gestión
+
+Equipo formado por estudiantes de Ingeniería de Sistemas de EAFIT con roles distribuidos: Product Owner (coordinación con la universidad), desarrolladores frontend y backend, ingeniero de datos/IA (resúmenes y embeddings), responsable DevOps (despliegue y CI/CD) y enlace administrativo institucional (verificación de docentes). El equipo combina experiencia práctica en desarrollo web, integración de APIs y metodologías ágiles (sprints), con acceso directo a usuarios reales para validación continua.
 
 ### Productos / Servicios
-- ** Perfiles docentes verificados: foto, cargos, formación, experiencia, materias impartidas (con semestres), tipo de materia (NFI/electiva/obligatoria), tiempo en EAFIT y enlaces profesionales.
-- ** Perfiles de estudiante: registro con nombre, ID EPIK, carrera y semestre.
-- ** Exploración y filtros avanzados: búsqueda por nombre, materia/código, carrera, tipo de materia, semestre, y tiempo en EAFIT.
-- ** Búsqueda semántica con IA: consultas en lenguaje natural y resultados ordenados por similitud.
-- ** Resumen automático de perfil: textos sintetizados por IA para lectura rápida.
-- ** Notificaciones de favoritos: Notificaciones automáticas de las clases y logros de tus profesores favoritos.
-- ** Dashboard administrativo: métricas de uso (profesores más buscados, materias sin responsable, términos de búsqueda frecuentes).
-- ** Política de privacidad: La universidad podrá tener acceso total a la cuenta de los usuarios, tanto estudiantes como profesores para garantizar el control y la veracidad de la información.
+- Perfiles docentes verificados: foto, cargos, formación, experiencia, materias impartidas (con semestres), tipo de materia (NFI/electiva/obligatoria), tiempo en EAFIT y enlaces profesionales.
+- Perfiles de estudiante: registro con nombre, ID EPIK, carrera y semestre.
+- Exploración y filtros avanzados: búsqueda por nombre, materia/código, carrera, tipo de materia, semestre, y tiempo en EAFIT.
+- Búsqueda semántica con IA: consultas en lenguaje natural y resultados ordenados por similitud.
+- Resumen automático de perfil: textos sintetizados por IA para lectura rápida.
+- Notificaciones de favoritos: Notificaciones automáticas de las clases y logros de tus profesores favoritos.
+- Dashboard administrativo: métricas de uso (profesores más buscados, materias sin responsable, términos de búsqueda frecuentes).
+- Política de privacidad: La universidad podrá tener acceso total a la cuenta de los usuarios, tanto estudiantes como profesores para garantizar el control y la veracidad de la información.
 
 ### Mercado Objetivo 
 - Estudiantes de pregrado y posgrado de la universidad EAFIT que necesitan información confiable para elegir materias y buscar mentores.
