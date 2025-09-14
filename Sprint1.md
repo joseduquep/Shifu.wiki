@@ -71,21 +71,42 @@ _Áreas administrativas de la universidad_
 * La plataforma puede servir como un recurso complementario para mostrar la calidad del cuerpo docente, fortaleciendo la transparencia y atracción de nuevos estudiantes.
 
 
-Clientes objetivo
+**Clientes objetivo**
 
-El principal cliente objetivo son los estudiantes de la Universidad EAFIT, tanto de pregrado como de posgrado, quienes necesitan información más completa y accesible sobre los profesores para tomar decisiones académicas mejor fundamentadas. Actualmente, muchos de ellos recurren a grupos informales de WhatsApp, foros o recomendaciones entre compañeros para conocer la forma de enseñanza y trayectoria de los docentes, lo que refleja una carencia de información oficial centralizada.
+El cliente objetivo principal es la Universidad EAFIT, y dentro de este contexto intervienen diversos actores, entre ellos: el área administrativa, que es la responsable de contratar y respaldar el desarrollo del proyecto. Para esta dependencia, la plataforma representa una herramienta institucional que mejora la organización y visibilidad de la información sobre los docentes, fortaleciendo la transparencia académica y optimizando los procesos de comunicación con la comunidad universitaria.
 
-Un segundo grupo lo constituyen los nuevos estudiantes, que requieren orientación al inicio de su vida universitaria. Contar con un perfil detallado de los docentes les permite adaptarse más rápidamente al entorno académico y tomar decisiones más seguras al momento de seleccionar asignaturas.
+Dentro de este marco, se reconocen también como usuarios clave a los estudiantes de pregrado y posgrado, quienes requieren información más completa y accesible sobre los profesores para tomar decisiones académicas mejor fundamentadas. Actualmente, muchos de ellos dependen de canales informales como grupos de WhatsApp o recomendaciones entre compañeros, lo que evidencia la necesidad de una fuente oficial y confiable.
 
-De manera complementaria, los profesores de cátedra y planta también forman parte de los clientes objetivos. Para ellos, la plataforma representa un medio para proyectar su perfil académico de manera organizada y visible, lo cual es especialmente relevante en el caso de los docentes de cátedra, quienes actualmente no tienen un espacio de difusión dentro de la página oficial de la universidad.
+De manera complementaria, los nuevos estudiantes constituyen un grupo especialmente beneficiado, ya que contar con perfiles claros de los docentes facilita su adaptación al entorno académico y los ayuda a seleccionar asignaturas con mayor seguridad.
+
+Por último, los profesores de planta y cátedra también se incluyen dentro del público de la plataforma, pues encuentran en ella un espacio para visibilizar su trayectoria académica y profesional. Esto es particularmente valioso en el caso de los docentes de cátedra, quienes actualmente no cuentan con un canal institucional que difunda su perfil.
 
 
+**Análisis de competencia**
+
+Análisis de competencia
+
+El principal referente institucional en EAFIT es el directorio de profesores de planta disponible en la página oficial. Su fortaleza radica en la confiabilidad de la información, pues proviene directamente de la universidad; sin embargo, su alcance es limitado, ya que excluye a los docentes de cátedra y solo ofrece datos básicos de formación académica sin mostrar experiencia, intereses o detalles prácticos que faciliten la elección de materias.
+
+En contraste, universidades como Los Andes, Harvard y MIT cuentan con directorios más completos, que incluyen publicaciones y proyectos de investigación. Estos perfiles refuerzan la seriedad académica de las instituciones y constituyen una de sus mayores fortalezas, aunque mantienen un enfoque estrictamente formal y académico, lo cual no responde a la necesidad de los estudiantes de contar con información cercana y práctica sobre sus profesores.
+
+Finalmente, aplicaciones externas como RateMyProfessor representan otra forma de competencia. Su atractivo está en la participación estudiantil y la posibilidad de conocer experiencias de otros alumnos, pero presentan debilidades importantes: carecen de información oficial, dependen de opiniones subjetivas y, en ocasiones, pueden afectar injustamente la reputación de los docentes.
+
+En este escenario, la propuesta se diferencia al combinar lo mejor de cada alternativa: mantiene la confiabilidad de la información institucional, amplía el alcance al incluir tanto a profesores de planta como de cátedra y evita la subjetividad de las opiniones al no permitir calificaciones ni comentarios. De esta manera, la plataforma se posiciona como una solución respetuosa, completa y accesible que responde a una necesidad aún no cubierta en el contexto local.
 
 
 ## Sección 4. Producto o Servicio
-*(Por completar en este sprint. Incluir descripción, propuesta de valor y ciclo de vida del producto.)*
 
----
+**Descripción del producto / servicio**
+La plataforma es un sistema digital que centraliza la información de los profesores de EAFIT, incluyendo perfiles verificados con datos académicos, experiencia, materias impartidas y tiempo en la institución. Incorpora funciones de búsqueda avanzada y semántica con IA, resúmenes automáticos de perfiles y un dashboard administrativo con métricas de uso. Los estudiantes cuentan con registros básicos que permiten personalizar su experiencia, y la universidad mantiene control de la información mediante políticas de privacidad.
+
+**Propuesta de valor**
+La solución ofrece a la universidad una herramienta institucional confiable y transparente que integra tanto a profesores de planta como de cátedra. Para los estudiantes, representa un acceso rápido y organizado a información clave que fortalece su toma de decisiones académicas. Para los docentes, es un espacio de visibilidad profesional, y para la administración, una plataforma de gestión y proyección innovadora.
+
+**Ciclo de vida del producto**
+En su lanzamiento, la estrategia se enfocará en adopción y capacitación. Durante el crecimiento, se consolidará como fuente principal de consulta académica. En la madurez, se integrará plenamente en la vida universitaria, y en su renovación se actualizará con mejoras tecnológicas y nuevas funcionalidades que mantendrán su relevancia a largo plazo.
+
+
 
 ## Sección 5. Implementación
 
