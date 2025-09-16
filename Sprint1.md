@@ -218,23 +218,95 @@ These milestones are **measurable, achievable, and consistent** with the project
 
 ## Section 7. Software Quality
 
-*(To be completed in this sprint. Include naming standards, static analysis, and branching strategy.)*
+### 7.1 Naming Standards
+
+**Directories**
+- `lowercase-kebab-case`  
+  Examples: `app/`, `lib/`, `public/`, `migrations/`
+
+**Files**
+- React components: `PascalCase.tsx`  
+  Examples: `Navbar.tsx`, `TeacherCard.tsx`
+- Non-component modules/utilities: `camelCase.ts` or `lowercase-kebab-case` (to match folder style)  
+  Examples: `adminClient.ts`, `admin-client.ts`
+- API routes & config files: `lowercase-kebab-case`  
+  Examples: `middleware.ts`, `next.config.ts`
+- Migrations: `YYYYMMDDHHmm_description.sql/ts`  
+  Example: `202509151030_create_users_table.sql`
+
+**Identifiers**
+- Variables, functions: `camelCase`
+- React components & classes: `PascalCase`
+- Constants: `UPPER_SNAKE_CASE`
+- TypeScript types/interfaces: `PascalCase` with suffixes like `Props`, `Response`, `Schema`  
+  Examples: `TeacherProps`, `LoginResponse`, `UserSchema`
+
+**Environment Variables**
+- Client-exposed: must start with `NEXT_PUBLIC_`  
+  Example: `NEXT_PUBLIC_SUPABASE_URL`
+- Server-only secrets: no prefix  
+  Example: `SUPABASE_SERVICE_ROLE`
+- Local dev file: `.env.local`
+
+**Imports**
+- Prefer alias `@/*` (configured in `tsconfig.json`) for intra-repo imports  
+- Avoid side-effect imports unless strictly required
+
+---
+
+### 7.2 Branching Model
+
+**Model**  
+- Trunk-based with short-lived feature branches
+
+**Default branch**  
+- `main` → stable and protected
+
+**Branch Names**
+- Features → `feature/<scope>-<short-desc>`  
+  Example: `feature/auth-signin`
+- Fixes → `fix/<scope>-<short-desc>`  
+  Example: `fix/navbar-overflow`
+- Chores/Refactors/Docs → `chore/...`, `refactor/...`, `docs/...`
+- Hotfixes → `hotfix/<issue>`  
+  Example: `hotfix/critical-login-bug`
+
+---
+
 
 ---
 
 ## Section 8. MVP Development V1
 
-*(To be completed in this sprint. Include functional compliance and technical development management.)*
+This section includes functional compliance and technical development management.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/210a7b53-3232-4569-beb6-402e8d550a6f" alt="MVP Screenshot 1" width="80%"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/337c411c-9fdd-4152-a017-222e2f9c00da" alt="MVP Screenshot 2" width="80%"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/672d31ed-1509-4507-b6c4-2080f7a9f274" alt="MVP Screenshot 3" width="80%"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9fbb2db6-d605-4809-b75c-8a14f7f7beec" alt="MVP Screenshot 4" width="80%"/>
+</p>
 
 ---
+
 
 ## Section 9. Meetings
 
-This section documents the sprint ceremonies with their respective evidence:
+This section documents the sprint ceremonies with their respective evidence.
 
-<img width="1600" height="939" alt="image" src="https://github.com/user-attachments/assets/9193cf46-0df8-4042-a627-b763e0137a46" />  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9193cf46-0df8-4042-a627-b763e0137a46" alt="Sprint 1 Meetings Evidence" width="80%"/>
+</p>
 
----
 
 ## Section 10. Retrospective
 
