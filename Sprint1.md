@@ -272,15 +272,6 @@ These milestones are **measurable, achievable, and consistent** with the project
 - **Design:** Ensure `SUPABASE_SERVICE_ROLE` never leaks client-side.  
 - **Acceptance:** Only `NEXT_PUBLIC_*` visible in client bundle.  
 - **Execution:** Inspect `window.__NEXT_DATA__` & devtools Sources.
-
----
-
-> **Evidence placeholders:**  
-> - Screenshots of console/logs.  
-> - Network traces for redirects.  
-> - Lighthouse JSON export.  
-> - Link Issues for bugs (label `bug`, `Sprint 1`).  
-
 ---
 
 ## Section 7. Software Quality
