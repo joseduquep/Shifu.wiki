@@ -379,9 +379,11 @@ This section documents the sprint ceremonies with their respective evidence.
 
 Compared to the previous delivery, and following the feedback given by professors Liliana and Paola, the team implemented improvements in:
 
-* **Backlog organization:** greater clarity in priorities and more realistic estimations.
-* **Internal communication:** we greatly improved communication among ourselves, task assignment, and the relationship between us is now closer, more dynamic, friendly, and team-oriented.
-* **Time management:** more accurate effort allocation, avoiding overload in individual tasks.
+- **Backlog organization:** greater clarity in priorities and more realistic estimations.  
+- **Internal communication:** improved collaboration, task assignment, and closer, friendlier team dynamics.  
+- **Time management:** more accurate effort allocation, avoiding overload in individual tasks.  
 
-<img width="1087" height="1370" alt="image" src="https://github.com/user-attachments/assets/e5e9b4d4-309e-44c5-8d78-9302bf2828f6" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e5e9b4d4-309e-44c5-8d78-9302bf2828f6" alt="Sprint 1 Retrospective Evidence" width="80%"/>
+</p>
 
