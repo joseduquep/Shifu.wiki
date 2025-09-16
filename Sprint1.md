@@ -212,7 +212,74 @@ These milestones are **measurable, achievable, and consistent** with the project
 
 ## Section 6. Test Cases
 
-*(To be completed in this sprint. Include design, acceptance criteria, execution, and error reporting.)*
+### Functional Test Cases
+
+**TC-ENV-001: Environment variables**
+- **Design:** Verify required envs load in correct contexts.  
+- **Acceptance:**  
+  - `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` → available client/server.  
+  - `SUPABASE_SERVICE_ROLE` → server-only.  
+- **Execution:** Start app, check logs, rename var to confirm fail-fast error.
+
+**TC-ENV-002: Node runtime**
+- **Design:** Ensure baseline runtime.  
+- **Acceptance:** App runs without warnings on Node 20+.  
+- **Execution:** `node -v`, start app, confirm no deprecation logs.
+
+**TC-MW-001: Session middleware (authenticated path)**
+- **Design:** `updateSession` returns user, sets cookies.  
+- **Acceptance:** Authenticated users reach `/dashboard` without loop. Cookies refresh.  
+- **Execution:** Log in, visit `/dashboard`, confirm 200 + updated cookies.
+
+**TC-MW-002: Redirect unauthenticated**
+- **Design:** Protect student routes.  
+- **Acceptance:** `/dashboard` redirects to `/login?redirect=/dashboard`.  
+- **Execution:** Private window, visit `/dashboard`, confirm redirect.
+
+**TC-MW-003: Role-based redirects**
+- **Design:** Enforce `studentProtected` vs `professorProtected`.  
+- **Acceptance:** Professor → `/profesores/dashboard`, Student → `/dashboard`.  
+- **Execution:** Log in with test roles, check navigation.
+
+**TC-AUTH-001: Client auth context**
+- **Design:** `AuthProvider` initializes user/profile.  
+- **Acceptance:**  
+  - On load → `loading = false`.  
+  - On sign-in → profile populated.  
+  - On sign-out → profile null + redirect `/`.  
+- **Execution:** Observe state via UI or console.
+
+**TC-AUTH-002: Missing profile handling**
+- **Design:** Graceful fallback if no profile row.  
+- **Acceptance:** UI usable, profile = null.  
+- **Execution:** Remove row, reload, confirm no crash.
+
+**TC-ADM-001: Admin client**
+- **Design:** `supabaseAdmin` only server-side.  
+- **Acceptance:** Not bundled client-side; descriptive error if env missing.  
+- **Execution:** Import server vs client, confirm behavior.
+
+---
+
+### Non-Functional Test Cases
+
+**TC-PERF-001: Performance baseline**
+- **Design:** Check first-load time & bundle size.  
+- **Acceptance:** TTFB < 800ms (dev), no major Supabase spikes.  
+- **Execution:** Lighthouse + Next.js route logs.
+
+**TC-SEC-001: Secrets exposure**
+- **Design:** Ensure `SUPABASE_SERVICE_ROLE` never leaks client-side.  
+- **Acceptance:** Only `NEXT_PUBLIC_*` visible in client bundle.  
+- **Execution:** Inspect `window.__NEXT_DATA__` & devtools Sources.
+
+---
+
+> **Evidence placeholders:**  
+> - Screenshots of console/logs.  
+> - Network traces for redirects.  
+> - Lighthouse JSON export.  
+> - Link Issues for bugs (label `bug`, `Sprint 1`).  
 
 ---
 
