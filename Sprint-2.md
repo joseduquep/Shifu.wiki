@@ -1,69 +1,74 @@
 # Sprint 2
 
-> Basado en la guía oficial “Sprint 2 – MVP Versión 2 – Documento maestro”.
+> Based on the official guide “Sprint 2 – MVP Version 2 – Master Document”.
 
 ---
 
-## Índice
-1. [Backlog y Evidencias de Ceremonias](#backlog-y-evidencias-de-ceremonias)
-2. [Plan de Negocio v2](#plan-de-negocio-v2)
-   - [2.1. Estrategia de Marketing y Ventas](#21-estrategia-de-marketing-y-ventas)
-   - [2.2. Finanzas](#22-finanzas)
-   - [2.3. Presupuesto de Pre-operación](#23-presupuesto-de-pre-operación)
-   - [2.4. Presupuesto de Operación](#24-presupuesto-de-operación)
-   - [2.5. Proyección Primer Año](#25-proyección-primer-año)
-   - [2.6. Balance y Punto de Equilibrio](#26-balance-y-punto-de-equilibrio)
-3. [Pruebas de Usabilidad (Protocolo – Planificación)](#pruebas-de-usabilidad-protocolo--planificación)
-4. [Pruebas Automáticas de Software](#pruebas-automáticas-de-software)
+## Table of Contents
+1. [Backlog and Ceremony Evidence](#backlog-and-ceremony-evidence)
+2. [Business Plan v2](#business-plan-v2)
+   - [2.1. Marketing and Sales Strategy](#21-marketing-and-sales-strategy)
+   - [2.2. Finance](#22-finance)
+   - [2.3. Pre-operation Budget](#23-pre-operation-budget)
+   - [2.4. Operation Budget](#24-operation-budget)
+   - [2.5. First-Year Projection](#25-first-year-projection)
+   - [2.6. Balance and Break-Even Point](#26-balance-and-break-even-point)
+3. [Usability Testing (Protocol – Planning)](#usability-testing-protocol--planning)
+4. [Automated Software Tests](#automated-software-tests)
 
 ---
 
-## Backlog y Evidencias de Ceremonias
+## Backlog and Ceremony Evidence
+
+###
+Backlog up to date available in "project" page 
+### Evidence 
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/647aa927-aad2-4659-a3dd-33bbd024d4af" />
 
 ---
 
-## Plan de Negocio v2
+## Business Plan v2
 
 ---
 
-## Pruebas de Usabilidad
+## Usability Testing
 
 ---
 
-## Pruebas Automáticas de Software
+## Automated Software Tests
 
-## Herramientas Utilizadas
+## Tools Used
 
 ### **Jest**
-**¿Qué es?** Framework de testing para JavaScript/TypeScript
-**¿Qué hace?**
-- Ejecuta pruebas automáticas
-- Proporciona funciones de verificación (expect)
-- Genera reportes de cobertura
-- Integra con Next.js
+**What is it?** Testing framework for JavaScript/TypeScript  
+**What does it do?**
+- Runs automated tests
+- Provides assertion functions (`expect`)
+- Generates coverage reports
+- Integrates with Next.js
 
 ### **React Testing Library**
-**¿Qué hace?**
-- Renderiza componentes en ambiente de testing
-- Simula interacciones del usuario
-- Enfoque en comportamiento, no implementación
+**What does it do?**
+- Renders components in a testing environment
+- Simulates user interactions
+- Focuses on behavior, not implementation
 
 ### **Zod**
-**¿Qué es?** Biblioteca de validación de esquemas
-**¿Qué hace?**
-- Valida datos de entrada
-- Transforma datos automáticamente
-- Proporciona mensajes de error claros
-- Integra con TypeScript
+**What is it?** Schema validation library  
+**What does it do?**
+- Validates input data
+- Transforms data automatically
+- Provides clear error messages
+- Integrates with TypeScript
 
-## Cómo Usar las Herramientas
+## How to Use the Tools
 
-### **Instalación**
+### **Installation**
 ```bash
 npm install --save-dev jest @testing-library/react @testing-library/jest-dom @testing-library/user-event jest-environment-jsdom @types/jest
 ```
 
-### **Configuración Básica**
+### **Basic Configuration**
 
 #### **jest.config.js**
 ```javascript
@@ -96,7 +101,7 @@ jest.mock('next/navigation', () => ({
 }))
 ```
 
-### **Comandos de Uso**
+### **Usage Commands**
 ```bash
 npm test                    # Ejecutar todas las pruebas
 npm run test:watch         # Modo desarrollo (auto-ejecuta)
@@ -106,14 +111,14 @@ npm test archivo.test.ts   # Ejecutar archivo específico
 
 ---
 
-## Qué Hicimos y Dónde lo Aplicamos
+## What We Did and Where We Applied It
 
-### **1. Validación de Esquemas (36 pruebas)**
+### **1. Schema Validation (36 tests)**
 
-#### **Dónde**: `__tests__/schemas/`
-#### **Qué hicimos**: Probamos todos los esquemas Zod del proyecto
+#### **Where**: `__tests__/schemas/`  
+#### **What we did**: We tested all Zod schemas in the project
 
-**Estudiantes** (`estudiantes.test.ts`):
+**Students** (`estudiantes.test.ts`):
 ```typescript
 test('debe validar datos válidos', () => {
   const validData = {
@@ -129,7 +134,7 @@ test('debe validar datos válidos', () => {
 })
 ```
 
-**Profesores** (`profesores.test.ts`):
+**Professors** (`profesores.test.ts`):
 ```typescript
 test('debe rechazar departamento_id inválido', () => {
   const invalidData = {
@@ -144,7 +149,7 @@ test('debe rechazar departamento_id inválido', () => {
 })
 ```
 
-**Materias** (`materias.test.ts`):
+**Courses** (`materias.test.ts`):
 ```typescript
 test('debe transformar código vacío a undefined', () => {
   const data = {
@@ -159,7 +164,7 @@ test('debe transformar código vacío a undefined', () => {
 })
 ```
 
-**Semestres** (`semestres.test.ts`):
+**Semesters** (`semestres.test.ts`):
 ```typescript
 test('debe rechazar término inválido', () => {
   const invalidData = {
@@ -172,10 +177,10 @@ test('debe rechazar término inválido', () => {
 })
 ```
 
-### **2. Funciones Utilitarias (16 pruebas)**
+### **2. Utility Functions (16 tests)**
 
-#### **Dónde**: `__tests__/schemas/simple.test.ts`
-#### **Qué hicimos**: Probamos validaciones y cálculos básicos
+#### **Where**: `__tests__/schemas/simple.test.ts`  
+#### **What we did**: We tested basic validations and calculations
 
 ```typescript
 test('debe validar formato de email', () => {
@@ -212,10 +217,10 @@ test('debe filtrar por nombre correctamente', () => {
 })
 ```
 
-### **3. Lógica de Componentes (6 pruebas)**
+### **3. Component Logic (6 tests)**
 
-#### **Dónde**: `__tests__/components/ProfessorCard-simple.test.tsx`
-#### **Qué hicimos**: Probamos funciones puras de componentes
+#### **Where**: `__tests__/components/ProfessorCard-simple.test.tsx`  
+#### **What we did**: We tested pure component functions
 
 ```typescript
 test('debe generar iniciales correctamente', () => {
@@ -242,10 +247,10 @@ test('debe formatear calificaciones correctamente', () => {
 })
 ```
 
-### **4. Integración de APIs (11 pruebas)**
+### **4. API Integration (11 tests)**
 
-#### **Dónde**: `__tests__/integration/professor-search-flow.test.tsx`
-#### **Qué hicimos**: Simulamos llamadas a APIs y flujos completos
+#### **Where**: `__tests__/integration/professor-search-flow.test.tsx`  
+#### **What we did**: We simulated API calls and full flows
 
 ```typescript
 test('debe realizar búsqueda por nombre de profesor', async () => {
@@ -282,10 +287,10 @@ test('debe manejar error de API', async () => {
 })
 ```
 
-### **5. Flujos End-to-End (11 pruebas)**
+### **5. End-to-End Flows (11 tests)**
 
-#### **Dónde**: `__tests__/e2e/rating-flow.test.tsx`
-#### **Qué hicimos**: Probamos procesos completos de usuario
+#### **Where**: `__tests__/e2e/rating-flow.test.tsx`  
+#### **What we did**: We tested complete user processes
 
 ```typescript
 test('debe completar flujo completo de calificación', async () => {
@@ -327,27 +332,26 @@ test('debe validar incrementos de 0.5 en calificación', () => {
 
 ---
 
-## 📊 Resultados Obtenidos
+## 📊 Results Achieved
 
 <img width="813" height="413" alt="image" src="https://github.com/user-attachments/assets/49d5419a-b80b-4327-9931-ec442f3606c6" />
 
+### **Final Statistics**
+- ✅ **78 passing tests**
+- ✅ **8 test suites**
+- ✅ **Runtime**: < 1 second
+- ✅ **Coverage**: 100% in critical modules
 
-### **Estadísticas Finales**
-- ✅ **78 pruebas pasando**
-- ✅ **8 suites de pruebas**
-- ✅ **Tiempo de ejecución**: < 1 segundo
-- ✅ **Cobertura**: 100% en módulos críticos
-
-### **Funcionalidades Cubiertas**
-| Módulo | Pruebas | Cobertura | Estado |
-|--------|---------|-----------|--------|
-| Validación Estudiantes | 13 | 100% | ✅ |
-| Validación Profesores | 7 | 100% | ✅ |
-| Validación Materias | 7 | 100% | ✅ |
-| Validación Semestres | 9 | 100% | ✅ |
-| Funciones Utilitarias | 16 | 100% | ✅ |
-| Lógica Componentes | 6 | 100% | ✅ |
-| Integración APIs | 11 | 100% | ✅ |
-| Flujos E2E | 11 | 100% | ✅ |
+### **Covered Features**
+| Module | Tests | Coverage | Status |
+|--------|-------|----------|--------|
+| Student Validation | 13 | 100% | ✅ |
+| Professor Validation | 7 | 100% | ✅ |
+| Course Validation | 7 | 100% | ✅ |
+| Semester Validation | 9 | 100% | ✅ |
+| Utility Functions | 16 | 100% | ✅ |
+| Component Logic | 6 | 100% | ✅ |
+| API Integration | 11 | 100% | ✅ |
+| E2E Flows | 11 | 100% | ✅ |
 
 ---
