@@ -127,53 +127,67 @@ This represents the **MVP development stage** of Shifu, covering 3–4 months un
 
 ---
 
-## **Operating Budget – Shifu**
+### **Operating Budget – Shifu**
 
-| **Type of Cost** | **Description** | **Estimated Monthly Cost (COP)** |
-|------------------|------------------|--------------------------------|
-| **Fixed Costs** |  |  |
-| Hosting & Cloud Services | VPS, database, backups, institutional domain | $250,000 |
-| Technical Maintenance | Patches, updates, bug fixes | $200,000 |
-| Operational Staff (Student Team) | 4 students part-time (avg $250,000 each monthly stipend) | $1,000,000 |
-| Administration & Communication Tools | Documentation, task management, reports | $50,000 |
-| **Total Fixed Monthly Costs** |  | **$1,500,000** |
-| **Variable Costs** |  |  |
-| Cost per Active User | Incremental database usage, email notifications, analytics | $350 per user |
+To keep the *Shifu* platform running, the following monthly operating costs are projected, considering that the system will be hosted on cloud servers and managed by the student technical team with institutional supervision.
+
+| **Type of Cost**                        | **Description**                                                               | **Estimated Monthly Cost (COP)** |
+| --------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------- |
+| **Fixed Costs**                         |                                                                               |                                  |
+| Hosting and cloud services              | Web server, database, backups, institutional domain                           | $200,000                         |
+| Technical maintenance                   | Basic support, updates, and bug fixes                                         | $150,000                         |
+| Operational staff (students/developers) | Partial dedication of the team (Product Owner, backend, frontend, AI, DevOps) | $120,000                         |
+| Other administrative services           | Communication tools, task management, reports, and documentation              | $30,000                          |
+| **Total fixed monthly costs**           |                                                                               | **$500,000**                     |
+| **Variable Costs**                      |                                                                               |                                  |
+| Cost per active user                    | Incremental consumption in database, storage, and notifications               | **$350 per user**                |
 
 ---
 
-## **Break-Even Point**
+### **Break-even Point**
 
-The university will pay a **monthly maintenance fee** calculated as:  
-**$2,500 COP per active user per month.**
+Based on the established costs, an estimated income per user is assumed, derived from an **internal license paid by Universidad EAFIT**, equivalent to **$2,000 COP per active user per month**.
 
-At that rate, Shifu reaches its **break-even point** with approximately **600 active users per month**:
+- **Contribution margin per user** = $2,000 – $350 = **$1,650**  
+- **Fixed costs** = **$500,000**  
+- **Break-even users** = $500,000 / $1,650 ≈ **303.03** → **≈304 usuarios** (redondeado al alza para cubrir costos)
 
-\[
-(600 \times 2,500) = 1,500,000 \text{ COP (covers fixed costs)}
-\]
-
-Given EAFIT’s student population (>12,000), reaching 600 active users represents only **5% adoption**, a highly achievable target.
+A ~**304 active users/month**, revenue covers both fixed and variable costs. A partir de ese nivel, cada usuario adicional aporta margen positivo.
 
 ---
 
 ## **First Year of Operation – Shifu**
 
-| **Month** | **Estimated Active Users** | **Revenue (COP)** | **Expenses (COP)** |
-|------------|----------------------------|-------------------|--------------------|
-| 1 | 200 | 500,000 | 1,500,000 |
-| 2 | 300 | 750,000 | 1,500,000 |
-| 3 | 400 | 1,000,000 | 1,500,000 |
-| 4 | 600 | 1,500,000 | 1,500,000 |
-| 5 | 800 | 2,000,000 | 1,500,000 |
-| 6 | 1,000 | 2,500,000 | 1,500,000 |
-| 7 | 1,200 | 3,000,000 | 1,500,000 |
-| 8 | 1,400 | 3,500,000 | 1,500,000 |
-| 9 | 1,600 | 4,000,000 | 1,500,000 |
-| 10 | 1,800 | 4,500,000 | 1,500,000 |
-| 11 | 2,000 | 5,000,000 | 1,500,000 |
-| 12 | 2,200 | 5,500,000 | 1,500,000 |
-| **Annual Total** | **≈15,000 cumulative users** | **$34,750,000** | **$18,000,000** |
+### **Product or Service**
+
+*Shifu* will offer its service through an **institutional licensing model with Universidad EAFIT**, allowing students, professors, and administrative staff to access the platform.  
+Revenue will be calculated based on the number of active monthly users.
+
+| **Product or Service**                               | **Value per Unit or Client** |
+| ---------------------------------------------------- | ---------------------------- |
+| Shifu University License (per active user per month) | $2,000 COP                   |
+
+---
+
+### **First-Year Projection**  
+*(Expenses include $500,000 fixed + $350 × users/month)*
+
+| **Month** | **Estimated Users** | **Revenue (COP)** | **Expenses (COP)** | **Net (COP)** |
+|----------:|---------------------:|------------------:|-------------------:|--------------:|
+| 1         | 100                  | 200,000           | 535,000            | -335,000      |
+| 2         | 150                  | 300,000           | 552,500            | -252,500      |
+| 3         | 200                  | 400,000           | 570,000            | -170,000      |
+| 4         | 300                  | 600,000           | 605,000            | -5,000        |
+| 5         | 400                  | 800,000           | 640,000            | 160,000       |
+| 6         | 500                  | 1,000,000         | 675,000            | 325,000       |
+| 7         | 700                  | 1,400,000         | 745,000            | 655,000       |
+| 8         | 900                  | 1,800,000         | 815,000            | 985,000       |
+| 9         | 1,100                | 2,200,000         | 885,000            | 1,315,000     |
+| 10        | 1,300                | 2,600,000         | 955,000            | 1,645,000     |
+| 11        | 1,500                | 3,000,000         | 1,025,000          | 1,975,000     |
+| 12        | 1,700                | 3,400,000         | 1,095,000          | 2,305,000     |
+| **Annual Total** | **8,850 user-months** | **$17,700,000** | **$9,097,500** | **$8,602,500** |
+
 
 ### **First-Year Analysis**
 - **Months 1–3:** pilot testing, low revenue, institutional promotion.  
