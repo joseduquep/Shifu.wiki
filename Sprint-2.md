@@ -29,9 +29,216 @@ Backlog up to date available in "project" page
      alt="Evidence"
      width="360" />
 
----
 
 ## Business Plan v2
+
+## **6. Marketing and Sales Strategy**
+
+### **Target Audience**
+
+The target audience of *Shifu* consists of **undergraduate and graduate students at Universidad EAFIT**, as well as **full-time and adjunct professors** and **administrative staff** involved in academic planning.
+
+* **Students:** seek reliable and complete information about professors to make informed decisions when choosing courses and mentors.
+* **Professors:** wish to increase their professional visibility and keep their academic profiles updated.
+* **Administrative staff:** need tools to plan academic offerings, detect gaps, and improve teaching management.
+
+The choice of this audience is justified by institutional context data: EAFIT has more than **12,000 active students** and around **1,000 professors**, of which approximately **70% are adjunct**. Currently, there is no centralized system that integrates complete profiles of all professors or offers functionalities for students to explore course offerings in a comparative or personalized way. This shows a clear opportunity for adoption within the university ecosystem.
+
+
+### **Marketing Strategy**
+
+The marketing strategy will focus on **positioning Shifu as an official, useful, and reliable tool** within EAFIT’s academic environment.
+A combination of digital and institutional tactics will be used:
+
+1. **Institutional launch (collaboration with EAFIT):**
+
+   * Presentation of the project through official university channels (EAFIT email, institutional portal, screens, and newsletters).
+   * Approval and support from the Communications or Academic Innovation department to increase credibility.
+
+2. **Awareness and adoption campaign among students:**
+
+   * Posts on social media (Instagram, TikTok, LinkedIn) with short and visual videos showing how easy it is to find and compare professors.
+   * “Shifu Ambassadors” strategy: student leaders or monitors who promote usage within specific faculties.
+   * Gamified promotions: badges or recognitions for the first active users (e.g., “Academic Explorer”).
+
+3. **Internal partnerships and academic visibility:**
+
+   * Presentations in classes, innovation fairs, and student events.
+   * Integration with academic portals (EPIK or the academic system site) to provide direct access from the tools students already use.
+
+4. **Content marketing:**
+
+   * Blog or microsection with tips on course selection, experiences of highlighted professors, and advice for building strong academic relationships.
+   * LinkedIn posts to strengthen the professional image of both the product and the professors.
+
+### **Sales Strategy**
+
+Although *Shifu* is not directly marketed to the general public, its adoption model is based on **institutional validation and internal licensing with EAFIT**, ensuring sustainability.
+Implementation stages:
+
+1. **Pilot stage (MVP version):**
+
+   * Free implementation within the university to measure usage and gather feedback.
+   * Validation of metrics (searches, viewed profiles, favorite professors).
+
+2. **Consolidation stage:**
+
+   * Presentation of results to the academic planning department to formalize an **institutional license or maintenance agreement**.
+
+### **Coherence with Consumer Habits and Value Proposition**
+
+The strategies are aligned with the real behavior of users:
+
+* **Students** at EAFIT are highly active on social media and institutional digital platforms, making the digital and interactive approach coherent.
+* **Professors and administrative staff** use internal systems (EPIK, Moodle, institutional email), where *Shifu* can be integrated naturally.
+* The **value proposition** is communicated directly: “a reliable and modern tool to get to know your professors and make better class choices.”
+
+
+## **7. Finances – Pre-Operation Budget**
+
+CATEGORIES | SOURCES |   | TOTAL (COP)
+-- | -- | -- | --
+  | Own (entrepreneurial team) | Other sources (EAFIT / institutional support) |  
+PERSONNEL | $5,000,000 | $2,000,000 | $7,000,000
+EQUIPMENT | $2,000,000 | $1,000,000 | $3,000,000
+SOFTWARE | $0 (educational and open-source licenses) | $1,000,000 (AI APIs, hosting) | $1,000,000
+PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION | $0 | $0 | $0
+TECHNICAL SERVICES (hosting, domain, CI/CD) | $800,000 | $800,000 | $1,600,000
+TOTAL | $7,800,000 | $4,800,000 | $12,600,000 COP
+
+### **Description of the Updated Budget**
+
+The pre-operation budget reflects the real and achievable costs for a **student team developing Shifu’s MVP** over an estimated period of **3 to 4 months**.
+
+* **Personnel:** symbolic compensation for the multidisciplinary team’s time and effort (development, data, coordination).
+* **Equipment:** includes maintenance or improvement of personal computers and peripherals necessary for smooth project development.
+* **Software:** relies on free or academic licenses; only minimal costs are considered for APIs or hosting.
+* **Technical services:** covers domain registration, basic servers, and test deployment at a low operational cost.
+* **Registration:** no cost, as it is an academic project without commercial patent filing.
+
+
+_**Clarification Note**_
+
+This budget represents the **pre-operational phase**, meaning the one-time costs required to **develop and launch the initial MVP** of *Shifu* within the university environment.
+After validation of the prototype, an **annual operational budget** will be developed to cover maintenance, updates, and institutional scaling.
+
+
+### **Operating Budget – Shifu**
+
+To keep the *Shifu* platform running, the following monthly operating costs are projected, considering that the system will be hosted on cloud servers and managed by the student technical team with institutional supervision.
+
+| **Type of Cost**                        | **Description**                                                               | **Estimated Monthly Cost (COP)** |
+| --------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------- |
+| **Fixed Costs**                         |                                                                               |                                  |
+| Hosting and cloud services              | Web server, database, backups, institutional domain                           | $200,000                         |
+| Technical maintenance                   | Basic support, updates, and bug fixes                                         | $150,000                         |
+| Operational staff (students/developers) | Partial dedication of the team (Product Owner, backend, frontend, AI, DevOps) | $120,000                         |
+| Other administrative services           | Communication tools, task management, reports, and documentation              | $30,000                          |
+| **Total fixed monthly costs**           |                                                                               | **$500,000**                     |
+| **Variable Costs**                      |                                                                               |                                  |
+| Cost per active user                    | Incremental consumption in database, storage, and notifications               | $380 per user                    |
+
+---
+
+### **Break-even Point**
+
+Based on the established costs, an estimated symbolic income per user is assumed, derived from an **internal license paid by Universidad EAFIT**, equivalent to **$2,000 COP per active user per month**.
+
+<img width="329" height="75" alt="image" src="https://github.com/user-attachments/assets/983f423f-8234-4b9e-b90b-8434c82961c7" />
+
+*Shifu* reaches its break-even point with **approximately 310 active users per month**, covering all operating costs.
+From the **311th user onward**, the platform begins to generate surplus or sustainability margins.
+Considering that EAFIT’s community includes over **12,000 students** and **1,000 professors**, the potential for institutional adoption ensures a **high level of economic viability** if implemented through a **university licensing model**.
+
+
+## **First Year of Operation – Shifu**
+
+### **Product or Service**
+
+*Shifu* will offer its service through an **institutional licensing model with Universidad EAFIT**, allowing students, professors, and administrative staff to access the platform.
+Revenue will be calculated based on the number of active monthly users.
+
+| **Product or Service**                               | **Value per Unit or Client** |
+| ---------------------------------------------------- | ---------------------------- |
+| Shifu University License (per active user per month) | $2,000 COP                   |
+
+---
+
+### **First-Year Projection**
+
+A progressive increase in users is expected as the university adopts the platform.
+The first semester will focus on the pilot and promotional phase, while the second semester will reflect full adoption.
+
+| **Month**        | **Estimated Clients or Users** | **Revenue (COP)** | **Expenses (COP)** |
+| ---------------- | ------------------------------ | ----------------- | ------------------ |
+| 1                | 100                            | 200,000           | 500,000            |
+| 2                | 150                            | 300,000           | 500,000            |
+| 3                | 200                            | 400,000           | 500,000            |
+| 4                | 300                            | 600,000           | 500,000            |
+| 5                | 400                            | 800,000           | 500,000            |
+| 6                | 500                            | 1,000,000         | 500,000            |
+| 7                | 700                            | 1,400,000         | 500,000            |
+| 8                | 900                            | 1,800,000         | 500,000            |
+| 9                | 1,100                          | 2,200,000         | 500,000            |
+| 10               | 1,300                          | 2,600,000         | 500,000            |
+| 11               | 1,500                          | 3,000,000         | 500,000            |
+| 12               | 1,700                          | 3,400,000         | 500,000            |
+| **Annual Total** | **~10,850 cumulative users**   | **$17,700,000**   | **$6,000,000**     |
+
+
+### **First-Year Analysis**
+
+During the first three months, *Shifu* will operate under a **pilot phase** focused on testing, data validation, and institutional feedback, with low initial revenue.
+From the fourth month onward, **steady growth** is expected due to:
+
+* Integration with academic systems (EPIK, Moodle).
+* Internal promotion and increased student usage.
+* Adoption by professors for profile updates and visibility.
+
+By the end of the first year, *Shifu* is projected to reach **over 1,700 active monthly users**, achieving **total revenue of $17.7 million COP** and an **estimated net profit of $11.7 million COP** — demonstrating a **profitable and sustainable operation**, capable of supporting ongoing feature development and maintenance.
+
+
+
+## **Balance and Break-Even Point**
+
+Based on the first-year operational projection, a balance was developed between the project’s income and expenses in order to determine the break-even point and assess its economic viability.
+
+During the first months, expenses exceed income due to the initial investment in maintenance, servers, and development time. Starting from the fourth month, the progressive growth in the number of users and institutional adoption generates a steady increase in monthly revenue.
+
+According to the projections, the **break-even point** will be reached in the **eighth month**, when monthly income ($1,800,000 COP) equals and surpasses fixed expenses ($500,000 COP). From that moment on, the project will begin to generate net profits, consolidating its financial sustainability.
+
+ 
+
+### **Annual Results Summary**
+
+| Concept                  | Total Annual Value (COP) |
+| ------------------------ | ------------------------ |
+| **Total Revenue**        | $17,700,000              |
+| **Total Expenses**       | $6,000,000               |
+| **Estimated Net Profit** | $11,700,000              |
+
+---
+
+### **General Project Balance**
+
+| Category        | Description                                                                       | Estimated Value (COP) |
+| --------------- | --------------------------------------------------------------------------------- | --------------------- |
+| **Assets**      | Computer equipment, web domain, hosting, software, and platform development value | $6,000,000            |
+| **Liabilities** | Operating and maintenance costs during the first year                             | $6,000,000            |
+| **Equity**      | Contributions from the development team and intellectual capital                  | $6,000,000            |
+
+---
+
+### **Financial Structure**
+
+The balance shows a **solid financial structure with no external debt**, supported by the founders’ own capital contributions.
+The **debt-to-equity ratio = 0**, reflecting a low financial risk and full control of the project by its developers.
+
+The positive revenue trend and the projected **66% profit margin** demonstrate a **profitable and sustainable operation**, capable of covering its fixed costs and generating surplus funds for reinvestment in technological improvements and institutional expansion.
+
+
+<img width="1583" height="983" alt="image" src="https://github.com/user-attachments/assets/a7151f00-7def-467f-bc0d-2b3f4e126107" />
+
 
 ---
 
