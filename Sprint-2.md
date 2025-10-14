@@ -32,7 +32,7 @@ Backlog up to date available in "project" page
 
 ## Business Plan v2
 
-## **6. Marketing and Sales Strategy**
+## Marketing and Sales Strategy**
 
 ### **Target Audience**
 
@@ -94,7 +94,7 @@ The strategies are aligned with the real behavior of users:
 * The **value proposition** is communicated directly: “a reliable and modern tool to get to know your professors and make better class choices.”
 
 
-## **7. Finances – Pre-Operation Budget**
+## Finances – Pre-Operation Budget**
 
 CATEGORIES | SOURCES |   | TOTAL (COP)
 -- | -- | -- | --
