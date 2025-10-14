@@ -244,6 +244,42 @@ The positive revenue trend and the projected **66% profit margin** demonstrate a
 
 ## Usability Testing
 
+# Method
+
+| Field               | Value                                                                |
+|---------------------|----------------------------------------------------------------------|
+| Test type           | Moderated remote (think-aloud)                                       |
+| Participants        | John Jairo Duque                              |
+| Session duration    | 10-15 min                                                            |
+| Recording           | Screen + audio                                                       |
+| Metrics             | success attempts, completion time, critical errors      |
+| Date(s)             | 10/10/2025                                                           |
+| Moderator           | Jose Duque                                                           |
+| Observer            | John Jairo Duque                                                     |
+| Tools               | PC with Windows 10 Home                                              |
+
+
+# Scenario (Top 5 MVP Tasks)
+
+| ID  | Task (User action)                                         | Where the user starts | Navigation path | Expected result | Related FR |
+|-----|------------------------------------------------------------|-----------------------|------------------|-----------------|-------------|
+| T1  | Log in with institutional email. User opens the Shifu landing page, enters institutional credentials, and clicks “Sign In.” | Landing page (Login screen) | Inputs credentials → presses “Sign In” → authentication handled by role-based system | Accesses dashboard/home page with personalized view | FR13 |
+| T2  | Search by area/keyword (e.g., “calculus”, “Human Resourses”). User uses the top search bar, types a keyword, and views matching professor profiles. | Home dashboard | Search bar → Enter keyword → Results list | At least one relevant profile appears; user explains why it matches | FR17 |
+| T3  | Filter by program/semester. User applies academic filters to narrow the results of professors displayed. | Home dashboard (after login) | Filter icon → Select program → Select semester → Apply filters | Filtered results refresh instantly and display expected subset | FR03 |
+| T4  | Add a professor to **Favorites**. User clicks on a star or heart icon in a professor profile card. | Professor search results or profile page | Click favorite icon → Confirmation animation/message | Icon changes state and professor is stored in user’s favorites | FR08 |
+| T5  | **Share** a profile. User opens a professor’s profile and selects the “Share” button to copy or send a link. | Professor profile view | Click share → Select option (copy link / send) | Share link generated and successfully opens on another device/browser | FR16 |
+
+
+# Quantitative Results
+
+| ID  | Success  | Avg. Time (mm:ss) | Notes |
+|-----|-----------|-------------------|-------|
+| T1  | 100% ✅   | 00:48             | All users logged in smoothly; no credential errors or delays. |
+| T2  | 100% ✅   | 01:22             | Users quickly found accurate profiles; search terms matched well. |
+| T3  | 100% ✅   | 00:56             | Filters applied correctly and updated results instantly. |
+| T4  | 100% ✅   | 00:41             | Favorite button was intuitive; visual confirmation worked perfectly. |
+| T5  | 100% ✅   | 00:37             | Share links generated and opened successfully on all attempts. |
+
 ---
 
 ## Automated Software Tests
