@@ -25,7 +25,9 @@ Backlog up to date available in "project" page
 <img width="1513" height="259" alt="image" src="https://github.com/user-attachments/assets/eee699a4-30fd-455d-b16e-cf8d34890e36" />
 
 ### Evidence 
-<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/647aa927-aad2-4659-a3dd-33bbd024d4af" />
+<img src="https://github.com/user-attachments/assets/647aa927-aad2-4659-a3dd-33bbd024d4af"
+     alt="Evidence"
+     width="360" />
 
 ---
 
