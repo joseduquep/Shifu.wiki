@@ -1,4 +1,4 @@
-# Sprint 2
+# Sprint 3
 
 > Based on the official guide “Sprint 3  – Master Document”.
 
