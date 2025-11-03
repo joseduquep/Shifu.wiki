@@ -6,10 +6,10 @@
 
 ## Table of Contents
 1. [Backlog and Ceremony Evidence](#backlog-and-ceremony-evidence)
-2. [Business Plan]
-3. [Usability test results]
-4. [User manual]
-5. [Application deployment]
+2. [Business Plan](#business-plan)
+3. [Usability test results](#usability-test-results)
+4. [User manual](#user-manual)
+5. [Application deployment](#application-deployment)
 
 
 
