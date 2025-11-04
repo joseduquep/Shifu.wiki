@@ -13,7 +13,7 @@
 
 
 
-## Business Plan
+# Business Plan
 
 **Risks and Contingencies**
 
@@ -412,3 +412,7 @@ test('debe validar incrementos de 0.5 en calificación', () => {
 | E2E Flows | 11 | 100% | ✅ |
 
 ---
+#User manual
+
+Here you can find instructions on how to use the Shifu platform:
+https://youtu.be/yz3ox2CnXGE 
