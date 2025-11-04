@@ -21,7 +21,7 @@
 
 **Low initial adoption by students or professors.**
 Although the proposal is based on existing digital habits, there is a risk that the university community may not actively use the platform during the initial stages.
-*Contingency measure:* conduct awareness campaigns with student ambassadors, integrate into institutional channels (EPIK, Moodle, EAFIT email), and offer usage incentives during the pilot phase.
+*Contingency measure:* conduct awareness campaigns with student ambassadors, integrate into institutional channels (EPIK, EAFIT email), and offer usage incentives during the pilot phase.
 
 **Institutional dependency (EAFIT) for adoption.**
 Since the project operates under an institutional subscription model, its continuity depends on the university’s acceptance and contract renewal.
@@ -49,7 +49,7 @@ The financial, technical, and operational analysis demonstrates that **Shifu is 
 
 **Economic viability:** the revenue model based on active users allows fixed costs to be covered with a threshold of only ~304 active users. With an expected adoption of more than 1,000 users in the first year, the project generates positive net margins (~48%).
 
-**Operational viability:** integration with existing institutional systems (EPIK, Moodle, Outlook) facilitates smooth implementation. Moreover, the platform can be managed by a small technical team under university supervision.
+**Operational viability:** integration with existing institutional systems (EPIK, Outlook) facilitates smooth implementation. Moreover, the platform can be managed by a small technical team under university supervision.
 
 In conclusion, **Shifu represents a realistic, scalable, and financially sound solution**, with potential for expansion to other educational institutions and the capacity to become a strategic academic support tool within the Colombian university ecosystem.
 
